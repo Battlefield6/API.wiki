@@ -10,26 +10,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **id** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**id**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -45,26 +26,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **designId** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**designId**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -80,26 +42,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **name** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**name**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -115,26 +58,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **description** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**description**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -150,26 +74,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **created** | <pre copy="false" lang="typescript">Date</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**created**</td><td><pre copy="false" lang="typescript">Date</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -185,26 +90,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **updated** | <pre copy="false" lang="typescript">Date</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**updated**</td><td><pre copy="false" lang="typescript">Date</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -220,26 +106,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **publishState** | <pre copy="false" lang="typescript">PublishState</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**publishState**</td><td><pre copy="false" lang="typescript">PublishState</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -255,26 +122,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **thumbnailUrl** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**thumbnailUrl**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -282,26 +130,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **data** | <pre copy="false" lang="typescript">any</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**data**</td><td><pre copy="false" lang="typescript">any</pre></td><td></td></tr></tr></tbody></table>
 
 **Returns:**
 

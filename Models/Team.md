@@ -11,27 +11,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **teamId** *(optional)* | <pre copy="false" lang="typescript">number</pre> |  (default: `0`) |
-| **capacity** *(optional)* | <pre copy="false" lang="typescript">number</pre> |  (default: `0`) |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**teamId** *(optional)*</td><td><pre copy="false" lang="typescript">number</pre></td><td> (default: `0`)</td></tr><tr><td>**capacity** *(optional)*</td><td><pre copy="false" lang="typescript">number</pre></td><td> (default: `0`)</td></tr></tr></tbody></table>
 
 ## Methods
 
@@ -39,26 +19,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **team** | <pre copy="false" lang="typescript">any</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**team**</td><td><pre copy="false" lang="typescript">any</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 

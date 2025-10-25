@@ -2,26 +2,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **limit** *(optional)* | <pre copy="false" lang="typescript">number</pre> |  (default: `10`) |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**limit** *(optional)*</td><td><pre copy="false" lang="typescript">number</pre></td><td> (default: `10`)</td></tr></tr></tbody></table>
 
 **Returns:**
 

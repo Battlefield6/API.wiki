@@ -10,26 +10,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **id** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**id**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -45,26 +26,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **commit** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**commit**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -80,26 +42,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **name** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**name**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -115,26 +58,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **thumbnails** | <pre copy="false" lang="typescript">string[]</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**thumbnails**</td><td><pre copy="false" lang="typescript">string[]</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -142,26 +66,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **index** | <pre copy="false" lang="typescript">number</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**index**</td><td><pre copy="false" lang="typescript">number</pre></td><td></td></tr></tr></tbody></table>
 
 **Returns:**
 
@@ -173,26 +78,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **url** | <pre copy="false" lang="typescript">string</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**url**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -200,26 +86,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **index** | <pre copy="false" lang="typescript">number</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**index**</td><td><pre copy="false" lang="typescript">number</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -227,26 +94,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **print** | <pre copy="false" lang="typescript">any</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**print**</td><td><pre copy="false" lang="typescript">any</pre></td><td></td></tr></tr></tbody></table>
 
 **Returns:**
 

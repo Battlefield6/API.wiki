@@ -2,27 +2,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **publishStates** *(optional)* | <pre copy="false" lang="typescript">PublishState[]</pre> |  (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
-| **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**publishStates** *(optional)*</td><td><pre copy="false" lang="typescript">PublishState[]</pre></td><td> (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`)</td></tr><tr><td>**includeDenied** *(optional)*</td><td><pre copy="false" lang="typescript">boolean</pre></td><td> (default: `false`)</td></tr></tr></tbody></table>
 
 **Returns:**
 
@@ -34,27 +14,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **publishStates** *(optional)* | <pre copy="false" lang="typescript">PublishState[]</pre> |  (default: `[]`) |
-| **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**publishStates** *(optional)*</td><td><pre copy="false" lang="typescript">PublishState[]</pre></td><td> (default: `[]`)</td></tr><tr><td>**includeDenied** *(optional)*</td><td><pre copy="false" lang="typescript">boolean</pre></td><td> (default: `false`)</td></tr></tr></tbody></table>
 
 **Returns:**
 
@@ -66,26 +26,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **playElementId** | <pre copy="false" lang="typescript">string | PlayElement</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**playElementId**</td><td><pre copy="false" lang="typescript">string | PlayElement</pre></td><td></td></tr></tr></tbody></table>
 
 **Returns:**
 
@@ -97,26 +38,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **data** | <pre copy="false" lang="typescript">any</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**data**</td><td><pre copy="false" lang="typescript">any</pre></td><td></td></tr></tr></tbody></table>
 
 **Returns:**
 
@@ -128,26 +50,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **playElement** | <pre copy="false" lang="typescript">PlayElement</pre> |  |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**playElement**</td><td><pre copy="false" lang="typescript">PlayElement</pre></td><td></td></tr></tr></tbody></table>
 
 **Returns:**
 
@@ -159,27 +62,7 @@
 
 **Parameters:**
 
-<table>  <thead>    <tr>      <th width="500px">Name</th>
-      <th width="500px">Type</th>
-      <th width="500px">Description</th>
-    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
-
-
-</td>
-<td>
-
-
-</td>
-</tr>
-
-  </tbody>
-</table>
-
-| Name | Type | Description |
-|------|------|-------------|
-| **id** | <pre copy="false" lang="typescript">string</pre> |  |
-| **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
-
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**id**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr><tr><td>**includeDenied** *(optional)*</td><td><pre copy="false" lang="typescript">boolean</pre></td><td> (default: `false`)</td></tr></tr></tbody></table>
 
 **Returns:**
 
