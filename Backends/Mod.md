@@ -9,7 +9,7 @@
 
 **Returns:**
 
-`Promise<ListModDataVersionsResponse | null>`
+<pre lang="typescript">Promise<ListModDataVersionsResponse | null></pre>
 
 -----
 
@@ -24,7 +24,7 @@
 
 **Returns:**
 
-`Promise<CreateModDataVersionResponse | null>`
+<pre lang="typescript">Promise<CreateModDataVersionResponse | null></pre>
 
 -----
 

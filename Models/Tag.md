@@ -15,7 +15,7 @@
 
 **Returns:**
 
-`Tag`
+<pre lang="typescript">Tag</pre>
 
 -----
 

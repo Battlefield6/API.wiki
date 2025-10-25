@@ -15,7 +15,7 @@
 
 **Returns:**
 
-`Option`
+<pre lang="typescript">Option</pre>
 
 -----
 

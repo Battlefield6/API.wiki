@@ -9,7 +9,7 @@
 
 **Returns:**
 
-`Promise<ListExperiencesResponse | null>`
+<pre lang="typescript">Promise<ListExperiencesResponse | null></pre>
 
 -----
 

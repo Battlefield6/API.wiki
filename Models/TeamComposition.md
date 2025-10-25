@@ -2,7 +2,7 @@
 
 **Returns:**
 
-`Team[]`
+<pre lang="typescript">Team[]</pre>
 
 -----
 
@@ -21,7 +21,7 @@
 
 **Returns:**
 
-`boolean`
+<pre lang="typescript">boolean</pre>
 
 -----
 
@@ -40,7 +40,7 @@
 
 **Returns:**
 
-`any`
+<pre lang="typescript">any</pre>
 
 -----
 

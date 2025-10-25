@@ -2,7 +2,7 @@
 
 **Returns:**
 
-`Promise<Blueprint[] | null>`
+<pre lang="typescript">Promise<Blueprint[] | null></pre>
 
 ---
 
@@ -30,7 +30,7 @@ console.log('Blueprints:', blueprints);
 
 **Returns:**
 
-`Promise<Blueprint[] | null>`
+<pre lang="typescript">Promise<Blueprint[] | null></pre>
 
 ---
 

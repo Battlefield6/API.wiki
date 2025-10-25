@@ -34,7 +34,7 @@
 
 **Returns:**
 
-`any`
+<pre lang="typescript">any</pre>
 
 -----
 

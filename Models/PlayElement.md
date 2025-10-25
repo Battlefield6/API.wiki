@@ -2,7 +2,7 @@
 
 **Returns:**
 
-`string`
+<pre lang="typescript">string</pre>
 
 -----
 
@@ -21,7 +21,7 @@
 
 **Returns:**
 
-`string`
+<pre lang="typescript">string</pre>
 
 -----
 
@@ -40,7 +40,7 @@
 
 **Returns:**
 
-`string`
+<pre lang="typescript">string</pre>
 
 -----
 
@@ -59,7 +59,7 @@
 
 **Returns:**
 
-`string`
+<pre lang="typescript">string</pre>
 
 -----
 
@@ -78,7 +78,7 @@
 
 **Returns:**
 
-`Date | null`
+<pre lang="typescript">Date | null</pre>
 
 -----
 
@@ -97,7 +97,7 @@
 
 **Returns:**
 
-`Date | null`
+<pre lang="typescript">Date | null</pre>
 
 -----
 
@@ -116,7 +116,7 @@
 
 **Returns:**
 
-`PublishState`
+<pre lang="typescript">PublishState</pre>
 
 -----
 
@@ -135,7 +135,7 @@
 
 **Returns:**
 
-`string | null`
+<pre lang="typescript">string | null</pre>
 
 -----
 
@@ -161,7 +161,7 @@
 
 **Returns:**
 
-`PlayElement`
+<pre lang="typescript">PlayElement</pre>
 
 -----
 
@@ -169,7 +169,7 @@
 
 **Returns:**
 
-`any`
+<pre lang="typescript">any</pre>
 
 -----
 

@@ -2,7 +2,7 @@
 
 **Returns:**
 
-`Map[]`
+<pre lang="typescript">Map[]</pre>
 
 -----
 
@@ -21,7 +21,7 @@
 
 **Returns:**
 
-`boolean`
+<pre lang="typescript">boolean</pre>
 
 -----
 
@@ -40,7 +40,7 @@
 
 **Returns:**
 
-`any`
+<pre lang="typescript">any</pre>
 
 -----
 

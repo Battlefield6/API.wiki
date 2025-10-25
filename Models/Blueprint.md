@@ -2,7 +2,7 @@
 
 **Returns:**
 
-`string`
+<pre lang="typescript">string</pre>
 
 -----
 
@@ -21,7 +21,7 @@
 
 **Returns:**
 
-`string`
+<pre lang="typescript">string</pre>
 
 -----
 
@@ -40,7 +40,7 @@
 
 **Returns:**
 
-`string`
+<pre lang="typescript">string</pre>
 
 -----
 
@@ -59,7 +59,7 @@
 
 **Returns:**
 
-`string[]`
+<pre lang="typescript">string[]</pre>
 
 -----
 
@@ -85,7 +85,7 @@
 
 **Returns:**
 
-`string`
+<pre lang="typescript">string</pre>
 
 -----
 
@@ -122,7 +122,7 @@
 
 **Returns:**
 
-`Blueprint`
+<pre lang="typescript">Blueprint</pre>
 
 -----
 
@@ -130,7 +130,7 @@
 
 **Returns:**
 
-`any`
+<pre lang="typescript">any</pre>
 
 -----
 

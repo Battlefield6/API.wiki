@@ -10,7 +10,7 @@
 
 **Returns:**
 
-`Promise<PlayElement[] | null>`
+<pre lang="typescript">Promise<PlayElement[] | null></pre>
 
 -----
 
@@ -26,7 +26,7 @@
 
 **Returns:**
 
-`Promise<GetOwnedPlayElementsResponseV2 | null>`
+<pre lang="typescript">Promise<GetOwnedPlayElementsResponseV2 | null></pre>
 
 -----
 
@@ -41,7 +41,7 @@
 
 **Returns:**
 
-`Promise<DeletePlayElementResponse | null>`
+<pre lang="typescript">Promise<DeletePlayElementResponse | null></pre>
 
 -----
 
@@ -56,7 +56,7 @@
 
 **Returns:**
 
-`Promise<PlayElementResponse | null>`
+<pre lang="typescript">Promise<PlayElementResponse | null></pre>
 
 -----
 
@@ -71,7 +71,7 @@
 
 **Returns:**
 
-`Promise<PlayElementResponse | null>`
+<pre lang="typescript">Promise<PlayElementResponse | null></pre>
 
 -----
 
@@ -87,7 +87,7 @@
 
 **Returns:**
 
-`Promise<PlayElement | null>`
+<pre lang="typescript">Promise<PlayElement | null></pre>
 
 -----
 
