@@ -1,10 +1,10 @@
-<details><summary><pre lang="typescript"><code>getId(): string</code></pre></summary>
+<details><summary><pre lang="typescript">getId(): string</pre></summary>
 
 **Returns:** `string`
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>setId(id): void</code></pre></summary>
+</details><details><summary><pre lang="typescript">setId(id): void</pre></summary>
 
 **Parameters:**
 
@@ -15,13 +15,13 @@
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>getVersion(): string</code></pre></summary>
+</details><details><summary><pre lang="typescript">getVersion(): string</pre></summary>
 
 **Returns:** `string`
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>setVersion(commit): void</code></pre></summary>
+</details><details><summary><pre lang="typescript">setVersion(commit): void</pre></summary>
 
 **Parameters:**
 
@@ -32,13 +32,13 @@
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>getName(): string</code></pre></summary>
+</details><details><summary><pre lang="typescript">getName(): string</pre></summary>
 
 **Returns:** `string`
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>setName(name): void</code></pre></summary>
+</details><details><summary><pre lang="typescript">setName(name): void</pre></summary>
 
 **Parameters:**
 
@@ -49,13 +49,13 @@
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>getThumbnails(): string[]</code></pre></summary>
+</details><details><summary><pre lang="typescript">getThumbnails(): string[]</pre></summary>
 
 **Returns:** `string[]`
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>setThumbnails(thumbnails): void</code></pre></summary>
+</details><details><summary><pre lang="typescript">setThumbnails(thumbnails): void</pre></summary>
 
 **Parameters:**
 
@@ -66,7 +66,7 @@
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>getThumbnail(index): string</code></pre></summary>
+</details><details><summary><pre lang="typescript">getThumbnail(index): string</pre></summary>
 
 **Parameters:**
 
@@ -79,7 +79,7 @@
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>addThumbnail(url): void</code></pre></summary>
+</details><details><summary><pre lang="typescript">addThumbnail(url): void</pre></summary>
 
 **Parameters:**
 
@@ -90,7 +90,7 @@
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>removeThumbnail(index): void</code></pre></summary>
+</details><details><summary><pre lang="typescript">removeThumbnail(index): void</pre></summary>
 
 **Parameters:**
 
@@ -101,7 +101,7 @@
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>fromJSON(print): Blueprint</code></pre></summary>
+</details><details><summary><pre lang="typescript">fromJSON(print): Blueprint</pre></summary>
 
 **Parameters:**
 
@@ -114,7 +114,7 @@
 
 -----
 
-</details><details><summary><pre lang="typescript"><code>toJSON(): any</code></pre></summary>
+</details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
 **Returns:** `any`
 

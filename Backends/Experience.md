@@ -1,4 +1,4 @@
-<details><summary><pre lang="typescript"><code>list(limit?): ListExperiencesResponse | null</code></pre></summary>
+<details><summary><pre lang="typescript">list(limit?): ListExperiencesResponse | null</pre></summary>
 
 **Parameters:**
 
