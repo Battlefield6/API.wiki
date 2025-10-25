@@ -2,7 +2,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **publishStates** *(optional)* | <pre copy="false" lang="typescript">PublishState[]</pre> |  (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
 | **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
@@ -18,7 +38,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **publishStates** *(optional)* | <pre copy="false" lang="typescript">PublishState[]</pre> |  (default: `[]`) |
 | **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
@@ -34,7 +74,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **playElementId** | <pre copy="false" lang="typescript">string | PlayElement</pre> |  |
 
@@ -49,7 +109,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **data** | <pre copy="false" lang="typescript">any</pre> |  |
 
@@ -64,7 +144,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **playElement** | <pre copy="false" lang="typescript">PlayElement</pre> |  |
 
@@ -79,7 +179,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **id** | <pre copy="false" lang="typescript">string</pre> |  |
 | **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |

@@ -10,7 +10,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **id** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -29,7 +49,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **commit** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -48,7 +88,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **name** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -67,7 +127,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **thumbnails** | <pre copy="false" lang="typescript">string[]</pre> |  |
 
@@ -78,7 +158,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **index** | <pre copy="false" lang="typescript">number</pre> |  |
 
@@ -93,7 +193,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **url** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -104,7 +224,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **index** | <pre copy="false" lang="typescript">number</pre> |  |
 
@@ -115,7 +255,27 @@
 
 **Parameters:**
 
-| Name | Type | Description |
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> API</th>
+      <th width="500px">CLI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+
+</td>
+<td>
+
+
+</td>
+</tr>
+
+  </tbody>
+</table>| Name | Type | Description |
 |------|------|-------------|
 | **print** | <pre copy="false" lang="typescript">any</pre> |  |
 
