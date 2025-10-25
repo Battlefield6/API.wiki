@@ -46,7 +46,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>name</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top"></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>name</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top">The name of the blueprint.</td></tr></tr></tbody></table>
 
 -----
 
