@@ -1,10 +1,10 @@
-<details><summary><code class="language-typescript">getMaps(): Map[]</code></summary>
+<details><summary><code lang="typescript">getMaps(): Map[]</code></summary>
 
 **Returns:** `Map[]`
 
 -----
 
-</details><details><summary><code class="language-typescript">setMaps(maps): void</code></summary>
+</details><details><summary><code lang="typescript">setMaps(maps): void</code></summary>
 
 **Parameters:**
 
@@ -15,13 +15,13 @@
 
 -----
 
-</details><details><summary><code class="language-typescript">isEmpty(): boolean</code></summary>
+</details><details><summary><code lang="typescript">isEmpty(): boolean</code></summary>
 
 **Returns:** `boolean`
 
 -----
 
-</details><details><summary><code class="language-typescript">fromJSON(mapRotation): void</code></summary>
+</details><details><summary><code lang="typescript">fromJSON(mapRotation): void</code></summary>
 
 **Parameters:**
 
@@ -32,7 +32,7 @@
 
 -----
 
-</details><details><summary><code class="language-typescript">toJSON(): any</code></summary>
+</details><details><summary><code lang="typescript">toJSON(): any</code></summary>
 
 **Returns:** `any`
 
