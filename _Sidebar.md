@@ -1,4 +1,4 @@
-## {% octicon "plus" aria-label="Add file" %} Backends
+## {% octicon "plus" %} Backends
 
 - [Blueprints](Blueprints)
 - [Experience](Experience)
