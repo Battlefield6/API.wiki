@@ -1,6 +1,6 @@
 <details><summary><code lang="typescript">list(): Blueprint[] | null</code></summary>
 
-<br><p>List all available blueprints.</p>
+<p>List all available blueprints.</p>
 
 
 
@@ -23,7 +23,7 @@ console.log('Blueprints:', blueprints);
 
 </details><details><summary><code lang="typescript">get(ids): Blueprint[] | null</code></summary>
 
-<br><p>Get all blueprints by given id's.</p>
+<p>Get all blueprints by given id's.</p>
 
 
 
