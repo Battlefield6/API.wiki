@@ -1,6 +1,8 @@
 <details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
-**Returns:** `any`
+**Returns:**
+
+`any`
 
 -----
 

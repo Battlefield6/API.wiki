@@ -1,6 +1,8 @@
 <details><summary><pre lang="typescript">getId(): string</pre></summary>
 
-**Returns:** `string`
+**Returns:**
+
+`string`
 
 -----
 
@@ -17,7 +19,9 @@
 
 </details><details><summary><pre lang="typescript">getDesignId(): string</pre></summary>
 
-**Returns:** `string`
+**Returns:**
+
+`string`
 
 -----
 
@@ -34,7 +38,9 @@
 
 </details><details><summary><pre lang="typescript">getName(): string</pre></summary>
 
-**Returns:** `string`
+**Returns:**
+
+`string`
 
 -----
 
@@ -51,7 +57,9 @@
 
 </details><details><summary><pre lang="typescript">getDescription(): string</pre></summary>
 
-**Returns:** `string`
+**Returns:**
+
+`string`
 
 -----
 
@@ -68,7 +76,9 @@
 
 </details><details><summary><pre lang="typescript">getCreated(): Date | null</pre></summary>
 
-**Returns:** `Date | null`
+**Returns:**
+
+`Date | null`
 
 -----
 
@@ -85,7 +95,9 @@
 
 </details><details><summary><pre lang="typescript">getUpdated(): Date | null</pre></summary>
 
-**Returns:** `Date | null`
+**Returns:**
+
+`Date | null`
 
 -----
 
@@ -102,7 +114,9 @@
 
 </details><details><summary><pre lang="typescript">getPublishState(): PublishState</pre></summary>
 
-**Returns:** `PublishState`
+**Returns:**
+
+`PublishState`
 
 -----
 
@@ -119,7 +133,9 @@
 
 </details><details><summary><pre lang="typescript">getThumbnailUrl(): string | null</pre></summary>
 
-**Returns:** `string | null`
+**Returns:**
+
+`string | null`
 
 -----
 
@@ -143,13 +159,17 @@
 | **data** | `any` |  |
 
 
-**Returns:** `PlayElement`
+**Returns:**
+
+`PlayElement`
 
 -----
 
 </details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
-**Returns:** `any`
+**Returns:**
+
+`any`
 
 -----
 

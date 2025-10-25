@@ -1,6 +1,8 @@
 <details><summary><pre lang="typescript">getMaps(): Map[]</pre></summary>
 
-**Returns:** `Map[]`
+**Returns:**
+
+`Map[]`
 
 -----
 
@@ -17,7 +19,9 @@
 
 </details><details><summary><pre lang="typescript">isEmpty(): boolean</pre></summary>
 
-**Returns:** `boolean`
+**Returns:**
+
+`boolean`
 
 -----
 
@@ -34,7 +38,9 @@
 
 </details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
-**Returns:** `any`
+**Returns:**
+
+`any`
 
 -----
 

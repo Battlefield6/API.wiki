@@ -13,7 +13,9 @@
 | **json** | `any` |  |
 
 
-**Returns:** `Tag`
+**Returns:**
+
+`Tag`
 
 -----
 

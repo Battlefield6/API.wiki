@@ -1,6 +1,8 @@
 <details><summary><pre lang="typescript">getId(): string</pre></summary>
 
-**Returns:** `string`
+**Returns:**
+
+`string`
 
 -----
 
@@ -17,7 +19,9 @@
 
 </details><details><summary><pre lang="typescript">getVersion(): string</pre></summary>
 
-**Returns:** `string`
+**Returns:**
+
+`string`
 
 -----
 
@@ -34,7 +38,9 @@
 
 </details><details><summary><pre lang="typescript">getName(): string</pre></summary>
 
-**Returns:** `string`
+**Returns:**
+
+`string`
 
 -----
 
@@ -51,7 +57,9 @@
 
 </details><details><summary><pre lang="typescript">getThumbnails(): string[]</pre></summary>
 
-**Returns:** `string[]`
+**Returns:**
+
+`string[]`
 
 -----
 
@@ -75,7 +83,9 @@
 | **index** | `number` |  |
 
 
-**Returns:** `string`
+**Returns:**
+
+`string`
 
 -----
 
@@ -110,13 +120,17 @@
 | **print** | `any` |  |
 
 
-**Returns:** `Blueprint`
+**Returns:**
+
+`Blueprint`
 
 -----
 
 </details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
-**Returns:** `any`
+**Returns:**
+
+`any`
 
 -----
 

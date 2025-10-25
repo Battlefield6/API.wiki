@@ -1,6 +1,8 @@
 <details><summary>List all available blueprints.<pre lang="typescript">list(): Blueprint[] | null</pre></summary>
 
-**Returns:** `Promise<Blueprint[] | null>`
+**Returns:**
+
+`Promise<Blueprint[] | null>`
 
 ---
 
@@ -26,7 +28,9 @@ console.log('Blueprints:', blueprints);
 | **ids** | `BlueprintId[]` | Array of blueprint ids. |
 
 
-**Returns:** `Promise<Blueprint[] | null>`
+**Returns:**
+
+`Promise<Blueprint[] | null>`
 
 ---
 

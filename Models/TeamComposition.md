@@ -1,6 +1,8 @@
 <details><summary><pre lang="typescript">getTeams(): Team[]</pre></summary>
 
-**Returns:** `Team[]`
+**Returns:**
+
+`Team[]`
 
 -----
 
@@ -17,7 +19,9 @@
 
 </details><details><summary><pre lang="typescript">isEmpty(): boolean</pre></summary>
 
-**Returns:** `boolean`
+**Returns:**
+
+`boolean`
 
 -----
 
@@ -34,7 +38,9 @@
 
 </details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
-**Returns:** `any`
+**Returns:**
+
+`any`
 
 -----
 

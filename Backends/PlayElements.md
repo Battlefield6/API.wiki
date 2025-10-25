@@ -8,7 +8,9 @@
 | **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
 
 
-**Returns:** `Promise<PlayElement[] | null>`
+**Returns:**
+
+`Promise<PlayElement[] | null>`
 
 -----
 
@@ -22,7 +24,9 @@
 | **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
 
 
-**Returns:** `Promise<GetOwnedPlayElementsResponseV2 | null>`
+**Returns:**
+
+`Promise<GetOwnedPlayElementsResponseV2 | null>`
 
 -----
 
@@ -35,7 +39,9 @@
 | **playElementId** | `string | PlayElement` |  |
 
 
-**Returns:** `Promise<DeletePlayElementResponse | null>`
+**Returns:**
+
+`Promise<DeletePlayElementResponse | null>`
 
 -----
 
@@ -48,7 +54,9 @@
 | **data** | `any` |  |
 
 
-**Returns:** `Promise<PlayElementResponse | null>`
+**Returns:**
+
+`Promise<PlayElementResponse | null>`
 
 -----
 
@@ -61,7 +69,9 @@
 | **playElement** | `PlayElement` |  |
 
 
-**Returns:** `Promise<PlayElementResponse | null>`
+**Returns:**
+
+`Promise<PlayElementResponse | null>`
 
 -----
 
@@ -75,7 +85,9 @@
 | **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
 
 
-**Returns:** `Promise<PlayElement | null>`
+**Returns:**
+
+`Promise<PlayElement | null>`
 
 -----
 
