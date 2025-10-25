@@ -21,7 +21,7 @@ console.log('Blueprints:', blueprints);
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>ids</b></td><td><pre copy="false" lang="typescript">BlueprintId[]</pre></td><td>Array of blueprint ids.</td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>ids</b></td><td valign="top"><pre copy="false" lang="typescript">BlueprintId[]</pre></td><td valign="top">Array of blueprint ids.</td></tr></tr></tbody></table>
 
 ###### Returns
 
