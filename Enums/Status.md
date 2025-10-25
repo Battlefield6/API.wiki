@@ -1,6 +1,6 @@
 | Name | Description |
 |------|-------------|
-| `Status.OK` |  |
+| `Status.OK` | The Request was successful. |
 | `Status.CANCELLED` |  |
 | `Status.UNKNOWN` |  |
 | `Status.INVALID_ARGUMENT` |  |
