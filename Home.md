@@ -1,1 +1,1 @@
-<table><thead><tr><th width="500px"></th><th width="500px"></th></tr></thead><tbody><tr width="600px"><tr><td>L</td><td>E</td><td>F</td><td>T</td></tr><tr><td>R</td><td>I</td><td>G</td><td>H</td><td>T</td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px"></th><th width="500px"></th></tr></thead><tbody><tr width="600px"><tr><td>LEFT</td></tr><tr><td>RIGHT</td></tr></tr></tbody></table>
