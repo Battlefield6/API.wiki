@@ -1,1 +1,1 @@
-Footer
+[![npm](https://img.shields.io/npm/v/battlefield6-api)](https://www.npmjs.com/package/battlefield6-api)
