@@ -1,4 +1,4 @@
-<details><summary>`list(limit?): ListExperiencesResponse | null`</summary>
+<details><summary><code>list(limit?): ListExperiencesResponse | null</code></summary>
 
 
 

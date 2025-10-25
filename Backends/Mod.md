@@ -1,4 +1,4 @@
-<details><summary>`list(playElementId): ListModDataVersionsResponse | null`</summary>
+<details><summary><code>list(playElementId): ListModDataVersionsResponse | null</code></summary>
 
 
 
@@ -13,7 +13,7 @@
 
 -----
 
-</details><details><summary>`create(playElementId): CreateModDataVersionResponse | null`</summary>
+</details><details><summary><code>create(playElementId): CreateModDataVersionResponse | null</code></summary>
 
 
 

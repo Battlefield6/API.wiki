@@ -1,4 +1,4 @@
-<details><summary>`list(publishStates?, includeDenied?): PlayElement[] | null`</summary>
+<details><summary><code>list(publishStates?, includeDenied?): PlayElement[] | null</code></summary>
 
 
 
@@ -14,7 +14,7 @@
 
 -----
 
-</details><details><summary>`listV2(publishStates?, includeDenied?): GetOwnedPlayElementsResponseV2 | null`</summary>
+</details><details><summary><code>listV2(publishStates?, includeDenied?): GetOwnedPlayElementsResponseV2 | null</code></summary>
 
 
 
@@ -30,7 +30,7 @@
 
 -----
 
-</details><details><summary>`delete(playElementId): DeletePlayElementResponse | null`</summary>
+</details><details><summary><code>delete(playElementId): DeletePlayElementResponse | null</code></summary>
 
 
 
@@ -45,7 +45,7 @@
 
 -----
 
-</details><details><summary>`create(data): PlayElementResponse | null`</summary>
+</details><details><summary><code>create(data): PlayElementResponse | null</code></summary>
 
 
 
@@ -60,7 +60,7 @@
 
 -----
 
-</details><details><summary>`update(playElement): PlayElementResponse | null`</summary>
+</details><details><summary><code>update(playElement): PlayElementResponse | null</code></summary>
 
 
 
@@ -75,7 +75,7 @@
 
 -----
 
-</details><details><summary>`get(id, includeDenied?): PlayElement | null`</summary>
+</details><details><summary><code>get(id, includeDenied?): PlayElement | null</code></summary>
 
 
 

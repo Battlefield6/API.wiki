@@ -1,4 +1,4 @@
-<details><summary>`toJSON(): any`</summary>
+<details><summary><code>toJSON(): any</code></summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>`fromJSON(map): void`</summary>
+</details><details><summary><code>fromJSON(map): void</code></summary>
 
 
 

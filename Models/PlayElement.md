@@ -1,4 +1,4 @@
-<details><summary>`getId(): string`</summary>
+<details><summary><code>getId(): string</code></summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>`setId(id): void`</summary>
+</details><details><summary><code>setId(id): void</code></summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary>`getDesignId(): string`</summary>
+</details><details><summary><code>getDesignId(): string</code></summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary>`setDesignId(designId): void`</summary>
+</details><details><summary><code>setDesignId(designId): void</code></summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary>`getName(): string`</summary>
+</details><details><summary><code>getName(): string</code></summary>
 
 
 
@@ -48,7 +48,7 @@
 
 -----
 
-</details><details><summary>`setName(name): void`</summary>
+</details><details><summary><code>setName(name): void</code></summary>
 
 
 
@@ -61,7 +61,7 @@
 
 -----
 
-</details><details><summary>`getDescription(): string`</summary>
+</details><details><summary><code>getDescription(): string</code></summary>
 
 
 
@@ -69,7 +69,7 @@
 
 -----
 
-</details><details><summary>`setDescription(description): void`</summary>
+</details><details><summary><code>setDescription(description): void</code></summary>
 
 
 
@@ -82,7 +82,7 @@
 
 -----
 
-</details><details><summary>`getCreated(): Date | null`</summary>
+</details><details><summary><code>getCreated(): Date | null</code></summary>
 
 
 
@@ -90,7 +90,7 @@
 
 -----
 
-</details><details><summary>`setCreated(created): void`</summary>
+</details><details><summary><code>setCreated(created): void</code></summary>
 
 
 
@@ -103,7 +103,7 @@
 
 -----
 
-</details><details><summary>`getUpdated(): Date | null`</summary>
+</details><details><summary><code>getUpdated(): Date | null</code></summary>
 
 
 
@@ -111,7 +111,7 @@
 
 -----
 
-</details><details><summary>`setUpdated(updated): void`</summary>
+</details><details><summary><code>setUpdated(updated): void</code></summary>
 
 
 
@@ -124,7 +124,7 @@
 
 -----
 
-</details><details><summary>`getPublishState(): PublishState`</summary>
+</details><details><summary><code>getPublishState(): PublishState</code></summary>
 
 
 
@@ -132,7 +132,7 @@
 
 -----
 
-</details><details><summary>`setPublishState(publishState): void`</summary>
+</details><details><summary><code>setPublishState(publishState): void</code></summary>
 
 
 
@@ -145,7 +145,7 @@
 
 -----
 
-</details><details><summary>`getThumbnailUrl(): string | null`</summary>
+</details><details><summary><code>getThumbnailUrl(): string | null</code></summary>
 
 
 
@@ -153,7 +153,7 @@
 
 -----
 
-</details><details><summary>`setThumbnailUrl(thumbnailUrl): void`</summary>
+</details><details><summary><code>setThumbnailUrl(thumbnailUrl): void</code></summary>
 
 
 
@@ -166,7 +166,7 @@
 
 -----
 
-</details><details><summary>`fromJSON(data): PlayElement`</summary>
+</details><details><summary><code>fromJSON(data): PlayElement</code></summary>
 
 
 
@@ -181,7 +181,7 @@
 
 -----
 
-</details><details><summary>`toJSON(): any`</summary>
+</details><details><summary><code>toJSON(): any</code></summary>
 
 
 

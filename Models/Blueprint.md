@@ -1,4 +1,4 @@
-<details><summary>`getId(): string`</summary>
+<details><summary><code>getId(): string</code></summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>`setId(id): void`</summary>
+</details><details><summary><code>setId(id): void</code></summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary>`getVersion(): string`</summary>
+</details><details><summary><code>getVersion(): string</code></summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary>`setVersion(commit): void`</summary>
+</details><details><summary><code>setVersion(commit): void</code></summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary>`getName(): string`</summary>
+</details><details><summary><code>getName(): string</code></summary>
 
 
 
@@ -48,7 +48,7 @@
 
 -----
 
-</details><details><summary>`setName(name): void`</summary>
+</details><details><summary><code>setName(name): void</code></summary>
 
 
 
@@ -61,7 +61,7 @@
 
 -----
 
-</details><details><summary>`getThumbnails(): string[]`</summary>
+</details><details><summary><code>getThumbnails(): string[]</code></summary>
 
 
 
@@ -69,7 +69,7 @@
 
 -----
 
-</details><details><summary>`setThumbnails(thumbnails): void`</summary>
+</details><details><summary><code>setThumbnails(thumbnails): void</code></summary>
 
 
 
@@ -82,7 +82,7 @@
 
 -----
 
-</details><details><summary>`getThumbnail(index): string`</summary>
+</details><details><summary><code>getThumbnail(index): string</code></summary>
 
 
 
@@ -97,7 +97,7 @@
 
 -----
 
-</details><details><summary>`addThumbnail(url): void`</summary>
+</details><details><summary><code>addThumbnail(url): void</code></summary>
 
 
 
@@ -110,7 +110,7 @@
 
 -----
 
-</details><details><summary>`removeThumbnail(index): void`</summary>
+</details><details><summary><code>removeThumbnail(index): void</code></summary>
 
 
 
@@ -123,7 +123,7 @@
 
 -----
 
-</details><details><summary>`fromJSON(print): Blueprint`</summary>
+</details><details><summary><code>fromJSON(print): Blueprint</code></summary>
 
 
 
@@ -138,7 +138,7 @@
 
 -----
 
-</details><details><summary>`toJSON(): any`</summary>
+</details><details><summary><code>toJSON(): any</code></summary>
 
 
 

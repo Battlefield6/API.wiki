@@ -1,4 +1,4 @@
-<details><summary>`getTeams(): Team[]`</summary>
+<details><summary><code>getTeams(): Team[]</code></summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>`setTeams(teams): void`</summary>
+</details><details><summary><code>setTeams(teams): void</code></summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary>`isEmpty(): boolean`</summary>
+</details><details><summary><code>isEmpty(): boolean</code></summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary>`fromJSON(mapRotation): void`</summary>
+</details><details><summary><code>fromJSON(mapRotation): void</code></summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary>`toJSON(): any`</summary>
+</details><details><summary><code>toJSON(): any</code></summary>
 
 
 

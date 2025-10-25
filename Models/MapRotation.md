@@ -1,4 +1,4 @@
-<details><summary>`getMaps(): Map[]`</summary>
+<details><summary><code>getMaps(): Map[]</code></summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>`setMaps(maps): void`</summary>
+</details><details><summary><code>setMaps(maps): void</code></summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary>`isEmpty(): boolean`</summary>
+</details><details><summary><code>isEmpty(): boolean</code></summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary>`fromJSON(mapRotation): void`</summary>
+</details><details><summary><code>fromJSON(mapRotation): void</code></summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary>`toJSON(): any`</summary>
+</details><details><summary><code>toJSON(): any</code></summary>
 
 
 

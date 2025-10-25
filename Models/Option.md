@@ -4,7 +4,7 @@
 
 **Since:** 1.0.0
 
-<details><summary>`fromJSON(json): Option`</summary>
+<details><summary><code>fromJSON(json): Option</code></summary>
 
 
 

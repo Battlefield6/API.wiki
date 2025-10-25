@@ -4,7 +4,7 @@
 
 **Since:** 1.0.0
 
-<details><summary>`fromJSON(json): Tag`</summary>
+<details><summary><code>fromJSON(json): Tag</code></summary>
 
 
 

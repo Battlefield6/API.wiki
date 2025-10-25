@@ -1,4 +1,4 @@
-<details><summary>`list(): Blueprint[] | null`</summary>
+<details><summary><code>list(): Blueprint[] | null</code></summary>
 
 > List all available blueprints.
 
@@ -21,7 +21,7 @@ console.log('Blueprints:', blueprints);
 
 -----
 
-</details><details><summary>`get(ids): Blueprint[] | null`</summary>
+</details><details><summary><code>get(ids): Blueprint[] | null</code></summary>
 
 > Get all blueprints by given id's.
 
