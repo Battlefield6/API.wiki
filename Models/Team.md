@@ -19,7 +19,7 @@
 
 ## Methods
 
-<details><summary><code language="typescript">fromJSON(team): void</code></summary>
+<details><summary><code class="language-typescript">fromJSON(team): void</code></summary>
 
 **Parameters:**
 
@@ -30,7 +30,7 @@
 
 -----
 
-</details><details><summary><code language="typescript">toJSON(): any</code></summary>
+</details><details><summary><code class="language-typescript">toJSON(): any</code></summary>
 
 **Returns:** `any`
 
