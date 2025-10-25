@@ -6,9 +6,7 @@
 
 ## Constructor
 
-```typescript
-new Team(teamId, capacity)
-```
+`new Team(teamId, capacity)`
 
 
 **Parameters:**

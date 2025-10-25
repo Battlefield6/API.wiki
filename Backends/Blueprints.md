@@ -8,7 +8,7 @@
 
 **Example:**
 
-```typescript
+```typescript copy
 import { Blueprints } from 'battlefield6-api';
 
 const blueprints = await Blueprints.list();
@@ -36,7 +36,7 @@ console.log('Blueprints:', blueprints);
 
 **Example:**
 
-```typescript
+```typescript copy
 import { Blueprints } from 'battlefield6-api';
 
 const blueprints = await Blueprints.get([{
