@@ -2,7 +2,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 ## Methods
 
-<details><summary><pre lang="typescript">getId(): string</pre></summary>
+<details><summary>Returns the ID of the blueprint.<pre lang="typescript">getId(): string</pre></summary>
 
 ###### Returns
 
@@ -10,7 +10,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">setId(id): void</pre></summary>
+</details><details><summary>Set the ID of the blueprint.<pre lang="typescript">setId(id): void</pre></summary>
 
 ###### Parameters
 
@@ -18,7 +18,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">getVersion(): string</pre></summary>
+</details><details><summary>Returns the version (`SHA-256` commit version) of the blueprint.<pre lang="typescript">getVersion(): string</pre></summary>
 
 ###### Returns
 
@@ -26,7 +26,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">setVersion(commit): void</pre></summary>
+</details><details><summary>Set the version of the blueprint.<pre lang="typescript">setVersion(commit): void</pre></summary>
 
 ###### Parameters
 
@@ -34,7 +34,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">getName(): string</pre></summary>
+</details><details><summary>Returns the name of the blueprint.<pre lang="typescript">getName(): string</pre></summary>
 
 ###### Returns
 
@@ -42,7 +42,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">setName(name): void</pre></summary>
+</details><details><summary>Set the name of the blueprint.<pre lang="typescript">setName(name): void</pre></summary>
 
 ###### Parameters
 
@@ -50,7 +50,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">getThumbnails(): string[]</pre></summary>
+</details><details><summary>Returns the list of available thumbnails.<pre lang="typescript">getThumbnails(): string[]</pre></summary>
 
 ###### Returns
 
@@ -58,7 +58,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">setThumbnails(thumbnails): void</pre></summary>
+</details><details><summary>Sets the list of available thumbnails.<pre lang="typescript">setThumbnails(thumbnails): void</pre></summary>
 
 ###### Parameters
 
@@ -66,7 +66,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">getThumbnail(index): string</pre></summary>
+</details><details><summary>Get a stored thumbnail by index.<pre lang="typescript">getThumbnail(index): string</pre></summary>
 
 ###### Parameters
 
@@ -78,7 +78,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">addThumbnail(url): void</pre></summary>
+</details><details><summary>Adds a new thumbnail to the list of available thumbnails.<pre lang="typescript">addThumbnail(url): void</pre></summary>
 
 ###### Parameters
 
@@ -86,7 +86,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">removeThumbnail(index): void</pre></summary>
+</details><details><summary>Deletes an assigned thumbnail.<pre lang="typescript">removeThumbnail(index): void</pre></summary>
 
 ###### Parameters
 
@@ -94,7 +94,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">fromJSON(print): Blueprint</pre></summary>
+</details><details><summary>Converts the received JSON data into a Blueprint object.<pre lang="typescript">fromJSON(print): Blueprint</pre></summary>
 
 ###### Parameters
 
@@ -106,7 +106,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
+</details><details><summary>Converts the blueprint object to valid JSON data.<pre lang="typescript">toJSON(): any</pre></summary>
 
 ###### Returns
 
