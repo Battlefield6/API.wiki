@@ -1,5 +1,6 @@
 > [!WARNING]
-> This Backend requires following: **VIP**
+> This Backend requires following **Account-Status**:
+> **VIP**
 
 <details><summary><pre lang="typescript">list(playElementId): ListModDataVersionsResponse | null</pre></summary>
 
