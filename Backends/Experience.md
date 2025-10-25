@@ -6,7 +6,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **limit** *(optional)* | `number` | - (default: `10`) |
+| **limit** *(optional)* | `number` |  (default: `10`) |
 
 
 **Returns:** `Promise<ListExperiencesResponse | null>`---

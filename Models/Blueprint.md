@@ -16,7 +16,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **id** | `string` | - |
+| **id** | `string` |  |
 ---
 
 
@@ -41,7 +41,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **commit** | `string` | - |
+| **commit** | `string` |  |
 ---
 
 
@@ -66,7 +66,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **name** | `string` | - |
+| **name** | `string` |  |
 ---
 
 
@@ -91,7 +91,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **thumbnails** | `string[]` | - |
+| **thumbnails** | `string[]` |  |
 ---
 
 
@@ -106,7 +106,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **index** | `number` | - |
+| **index** | `number` |  |
 
 
 **Returns:** `string`---
@@ -123,7 +123,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **url** | `string` | - |
+| **url** | `string` |  |
 ---
 
 
@@ -138,7 +138,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **index** | `number` | - |
+| **index** | `number` |  |
 ---
 
 
@@ -153,7 +153,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **print** | `any` | - |
+| **print** | `any` |  |
 
 
 **Returns:** `Blueprint`---

@@ -16,7 +16,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **teams** | `Team[]` | - |
+| **teams** | `Team[]` |  |
 ---
 
 
@@ -41,7 +41,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **mapRotation** | `any` | - |
+| **mapRotation** | `any` |  |
 ---
 
 

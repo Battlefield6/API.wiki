@@ -6,8 +6,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **publishStates** *(optional)* | `PublishState[]` | - (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
-| **includeDenied** *(optional)* | `boolean` | - (default: `false`) |
+| **publishStates** *(optional)* | `PublishState[]` |  (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
+| **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
 
 
 **Returns:** `Promise<PlayElement[] | null>`---
@@ -24,8 +24,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **publishStates** *(optional)* | `PublishState[]` | - (default: `[]`) |
-| **includeDenied** *(optional)* | `boolean` | - (default: `false`) |
+| **publishStates** *(optional)* | `PublishState[]` |  (default: `[]`) |
+| **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
 
 
 **Returns:** `Promise<GetOwnedPlayElementsResponseV2 | null>`---
@@ -42,7 +42,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **playElementId** | `string | PlayElement` | - |
+| **playElementId** | `string | PlayElement` |  |
 
 
 **Returns:** `Promise<DeletePlayElementResponse | null>`---
@@ -59,7 +59,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **data** | `any` | - |
+| **data** | `any` |  |
 
 
 **Returns:** `Promise<PlayElementResponse | null>`---
@@ -76,7 +76,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **playElement** | `PlayElement` | - |
+| **playElement** | `PlayElement` |  |
 
 
 **Returns:** `Promise<PlayElementResponse | null>`---
@@ -93,8 +93,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **id** | `string` | - |
-| **includeDenied** *(optional)* | `boolean` | - (default: `false`) |
+| **id** | `string` |  |
+| **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
 
 
 **Returns:** `Promise<PlayElement | null>`---

@@ -16,7 +16,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **maps** | `Map[]` | - |
+| **maps** | `Map[]` |  |
 ---
 
 
@@ -41,7 +41,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **mapRotation** | `any` | - |
+| **mapRotation** | `any` |  |
 ---
 
 
