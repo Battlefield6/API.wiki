@@ -4,7 +4,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **playElementId** | `string` |  |
+| **playElementId** | <pre lang="typescript">string</pre> |  |
 
 
 **Returns:**
@@ -19,7 +19,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **playElementId** | `string` |  |
+| **playElementId** | <pre lang="typescript">string</pre> |  |
 
 
 **Returns:**

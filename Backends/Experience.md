@@ -4,7 +4,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **limit** *(optional)* | `number` |  (default: `10`) |
+| **limit** *(optional)* | <pre lang="typescript">number</pre> |  (default: `10`) |
 
 
 **Returns:**

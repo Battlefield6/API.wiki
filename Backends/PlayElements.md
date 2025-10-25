@@ -4,8 +4,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **publishStates** *(optional)* | `PublishState[]` |  (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
-| **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
+| **publishStates** *(optional)* | <pre lang="typescript">PublishState[]</pre> |  (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
+| **includeDenied** *(optional)* | <pre lang="typescript">boolean</pre> |  (default: `false`) |
 
 
 **Returns:**
@@ -20,8 +20,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **publishStates** *(optional)* | `PublishState[]` |  (default: `[]`) |
-| **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
+| **publishStates** *(optional)* | <pre lang="typescript">PublishState[]</pre> |  (default: `[]`) |
+| **includeDenied** *(optional)* | <pre lang="typescript">boolean</pre> |  (default: `false`) |
 
 
 **Returns:**
@@ -36,7 +36,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **playElementId** | `string | PlayElement` |  |
+| **playElementId** | <pre lang="typescript">string | PlayElement</pre> |  |
 
 
 **Returns:**
@@ -51,7 +51,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **data** | `any` |  |
+| **data** | <pre lang="typescript">any</pre> |  |
 
 
 **Returns:**
@@ -66,7 +66,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **playElement** | `PlayElement` |  |
+| **playElement** | <pre lang="typescript">PlayElement</pre> |  |
 
 
 **Returns:**
@@ -81,8 +81,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **id** | `string` |  |
-| **includeDenied** *(optional)* | `boolean` |  (default: `false`) |
+| **id** | <pre lang="typescript">string</pre> |  |
+| **includeDenied** *(optional)* | <pre lang="typescript">boolean</pre> |  (default: `false`) |
 
 
 **Returns:**

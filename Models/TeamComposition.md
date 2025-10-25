@@ -12,7 +12,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **teams** | `Team[]` |  |
+| **teams** | <pre lang="typescript">Team[]</pre> |  |
 
 
 -----
@@ -31,7 +31,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **mapRotation** | `any` |  |
+| **mapRotation** | <pre lang="typescript">any</pre> |  |
 
 
 -----

@@ -13,8 +13,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **teamId** *(optional)* | `number` |  (default: `0`) |
-| **capacity** *(optional)* | `number` |  (default: `0`) |
+| **teamId** *(optional)* | <pre lang="typescript">number</pre> |  (default: `0`) |
+| **capacity** *(optional)* | <pre lang="typescript">number</pre> |  (default: `0`) |
 
 
 ## Methods
@@ -25,7 +25,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **team** | `any` |  |
+| **team** | <pre lang="typescript">any</pre> |  |
 
 
 -----
