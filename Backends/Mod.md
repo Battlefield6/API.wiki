@@ -1,4 +1,4 @@
-<details><summary><pre lang="typescript">list(playElementId): ListModDataVersionsResponse | null</pre></summary>
+<details><summary style="list-style: none;"><pre lang="typescript">list(playElementId): ListModDataVersionsResponse | null</pre></summary>
 
 **Parameters:**
 
@@ -11,7 +11,7 @@
 
 -----
 
-</details><details><summary><pre lang="typescript">create(playElementId): CreateModDataVersionResponse | null</pre></summary>
+</details><details><summary style="list-style: none;"><pre lang="typescript">create(playElementId): CreateModDataVersionResponse | null</pre></summary>
 
 **Parameters:**
 
