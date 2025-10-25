@@ -8,4 +8,4 @@
 
 ###### Enum
 
-<p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="Assets/Dark/Icons/Model.png#gh-dark-mode-only"><img alt="" valign="middle" src="Assets/Light/Icons/Model.png"></picture> <a href="Status">Status</a></p>
+<p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="Assets/Dark/Icons/Enum.png#gh-dark-mode-only"><img alt="" valign="middle" src="Assets/Light/Icons/Enum.png"></picture> <a href="Status">Status</a></p>
