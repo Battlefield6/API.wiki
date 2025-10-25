@@ -21,7 +21,7 @@ new Team(teamId, capacity)
 
 ## Methods
 
-<details><summary><code>fromJSON(team): void</code></summary>
+<details><summary><code lang="typescript">fromJSON(team): void</code></summary>
 
 
 
@@ -34,7 +34,7 @@ new Team(teamId, capacity)
 
 -----
 
-</details><details><summary><code>toJSON(): any</code></summary>
+</details><details><summary><code lang="typescript">toJSON(): any</code></summary>
 
 
 

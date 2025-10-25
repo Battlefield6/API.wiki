@@ -1,4 +1,4 @@
-<details><summary><code>getId(): string</code></summary>
+<details><summary><code lang="typescript">getId(): string</code></summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary><code>setId(id): void</code></summary>
+</details><details><summary><code lang="typescript">setId(id): void</code></summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary><code>getVersion(): string</code></summary>
+</details><details><summary><code lang="typescript">getVersion(): string</code></summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary><code>setVersion(commit): void</code></summary>
+</details><details><summary><code lang="typescript">setVersion(commit): void</code></summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary><code>getName(): string</code></summary>
+</details><details><summary><code lang="typescript">getName(): string</code></summary>
 
 
 
@@ -48,7 +48,7 @@
 
 -----
 
-</details><details><summary><code>setName(name): void</code></summary>
+</details><details><summary><code lang="typescript">setName(name): void</code></summary>
 
 
 
@@ -61,7 +61,7 @@
 
 -----
 
-</details><details><summary><code>getThumbnails(): string[]</code></summary>
+</details><details><summary><code lang="typescript">getThumbnails(): string[]</code></summary>
 
 
 
@@ -69,7 +69,7 @@
 
 -----
 
-</details><details><summary><code>setThumbnails(thumbnails): void</code></summary>
+</details><details><summary><code lang="typescript">setThumbnails(thumbnails): void</code></summary>
 
 
 
@@ -82,7 +82,7 @@
 
 -----
 
-</details><details><summary><code>getThumbnail(index): string</code></summary>
+</details><details><summary><code lang="typescript">getThumbnail(index): string</code></summary>
 
 
 
@@ -97,7 +97,7 @@
 
 -----
 
-</details><details><summary><code>addThumbnail(url): void</code></summary>
+</details><details><summary><code lang="typescript">addThumbnail(url): void</code></summary>
 
 
 
@@ -110,7 +110,7 @@
 
 -----
 
-</details><details><summary><code>removeThumbnail(index): void</code></summary>
+</details><details><summary><code lang="typescript">removeThumbnail(index): void</code></summary>
 
 
 
@@ -123,7 +123,7 @@
 
 -----
 
-</details><details><summary><code>fromJSON(print): Blueprint</code></summary>
+</details><details><summary><code lang="typescript">fromJSON(print): Blueprint</code></summary>
 
 
 
@@ -138,7 +138,7 @@
 
 -----
 
-</details><details><summary><code>toJSON(): any</code></summary>
+</details><details><summary><code lang="typescript">toJSON(): any</code></summary>
 
 
 

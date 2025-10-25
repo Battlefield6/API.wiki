@@ -4,7 +4,7 @@
 
 **Since:** 1.0.0
 
-<details><summary><code>fromJSON(json): Option</code></summary>
+<details><summary><code lang="typescript">fromJSON(json): Option</code></summary>
 
 
 

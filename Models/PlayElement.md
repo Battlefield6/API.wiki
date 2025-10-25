@@ -1,4 +1,4 @@
-<details><summary><code>getId(): string</code></summary>
+<details><summary><code lang="typescript">getId(): string</code></summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary><code>setId(id): void</code></summary>
+</details><details><summary><code lang="typescript">setId(id): void</code></summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary><code>getDesignId(): string</code></summary>
+</details><details><summary><code lang="typescript">getDesignId(): string</code></summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary><code>setDesignId(designId): void</code></summary>
+</details><details><summary><code lang="typescript">setDesignId(designId): void</code></summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary><code>getName(): string</code></summary>
+</details><details><summary><code lang="typescript">getName(): string</code></summary>
 
 
 
@@ -48,7 +48,7 @@
 
 -----
 
-</details><details><summary><code>setName(name): void</code></summary>
+</details><details><summary><code lang="typescript">setName(name): void</code></summary>
 
 
 
@@ -61,7 +61,7 @@
 
 -----
 
-</details><details><summary><code>getDescription(): string</code></summary>
+</details><details><summary><code lang="typescript">getDescription(): string</code></summary>
 
 
 
@@ -69,7 +69,7 @@
 
 -----
 
-</details><details><summary><code>setDescription(description): void</code></summary>
+</details><details><summary><code lang="typescript">setDescription(description): void</code></summary>
 
 
 
@@ -82,7 +82,7 @@
 
 -----
 
-</details><details><summary><code>getCreated(): Date | null</code></summary>
+</details><details><summary><code lang="typescript">getCreated(): Date | null</code></summary>
 
 
 
@@ -90,7 +90,7 @@
 
 -----
 
-</details><details><summary><code>setCreated(created): void</code></summary>
+</details><details><summary><code lang="typescript">setCreated(created): void</code></summary>
 
 
 
@@ -103,7 +103,7 @@
 
 -----
 
-</details><details><summary><code>getUpdated(): Date | null</code></summary>
+</details><details><summary><code lang="typescript">getUpdated(): Date | null</code></summary>
 
 
 
@@ -111,7 +111,7 @@
 
 -----
 
-</details><details><summary><code>setUpdated(updated): void</code></summary>
+</details><details><summary><code lang="typescript">setUpdated(updated): void</code></summary>
 
 
 
@@ -124,7 +124,7 @@
 
 -----
 
-</details><details><summary><code>getPublishState(): PublishState</code></summary>
+</details><details><summary><code lang="typescript">getPublishState(): PublishState</code></summary>
 
 
 
@@ -132,7 +132,7 @@
 
 -----
 
-</details><details><summary><code>setPublishState(publishState): void</code></summary>
+</details><details><summary><code lang="typescript">setPublishState(publishState): void</code></summary>
 
 
 
@@ -145,7 +145,7 @@
 
 -----
 
-</details><details><summary><code>getThumbnailUrl(): string | null</code></summary>
+</details><details><summary><code lang="typescript">getThumbnailUrl(): string | null</code></summary>
 
 
 
@@ -153,7 +153,7 @@
 
 -----
 
-</details><details><summary><code>setThumbnailUrl(thumbnailUrl): void</code></summary>
+</details><details><summary><code lang="typescript">setThumbnailUrl(thumbnailUrl): void</code></summary>
 
 
 
@@ -166,7 +166,7 @@
 
 -----
 
-</details><details><summary><code>fromJSON(data): PlayElement</code></summary>
+</details><details><summary><code lang="typescript">fromJSON(data): PlayElement</code></summary>
 
 
 
@@ -181,7 +181,7 @@
 
 -----
 
-</details><details><summary><code>toJSON(): any</code></summary>
+</details><details><summary><code lang="typescript">toJSON(): any</code></summary>
 
 
 
