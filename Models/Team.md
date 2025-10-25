@@ -30,8 +30,6 @@ new Team(teamId, capacity)
 | Name | Type | Description |
 |------|------|-------------|
 | **team** | `any` |  |
----
-
 
 
 -----
@@ -40,9 +38,7 @@ new Team(teamId, capacity)
 
 
 
-**Returns:** `any`---
-
-
+**Returns:** `any`
 
 -----
 

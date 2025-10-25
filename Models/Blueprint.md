@@ -2,9 +2,7 @@
 
 
 
-**Returns:** `string`---
-
-
+**Returns:** `string`
 
 -----
 
@@ -17,8 +15,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **id** | `string` |  |
----
-
 
 
 -----
@@ -27,9 +23,7 @@
 
 
 
-**Returns:** `string`---
-
-
+**Returns:** `string`
 
 -----
 
@@ -42,8 +36,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **commit** | `string` |  |
----
-
 
 
 -----
@@ -52,9 +44,7 @@
 
 
 
-**Returns:** `string`---
-
-
+**Returns:** `string`
 
 -----
 
@@ -67,8 +57,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **name** | `string` |  |
----
-
 
 
 -----
@@ -77,9 +65,7 @@
 
 
 
-**Returns:** `string[]`---
-
-
+**Returns:** `string[]`
 
 -----
 
@@ -92,8 +78,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **thumbnails** | `string[]` |  |
----
-
 
 
 -----
@@ -109,9 +93,7 @@
 | **index** | `number` |  |
 
 
-**Returns:** `string`---
-
-
+**Returns:** `string`
 
 -----
 
@@ -124,8 +106,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **url** | `string` |  |
----
-
 
 
 -----
@@ -139,8 +119,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **index** | `number` |  |
----
-
 
 
 -----
@@ -156,9 +134,7 @@
 | **print** | `any` |  |
 
 
-**Returns:** `Blueprint`---
-
-
+**Returns:** `Blueprint`
 
 -----
 
@@ -166,9 +142,7 @@
 
 
 
-**Returns:** `any`---
-
-
+**Returns:** `any`
 
 -----
 

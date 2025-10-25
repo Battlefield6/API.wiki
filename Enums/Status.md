@@ -1,7 +1,5 @@
 Represents the status of a `gRPC` request, is used internally, and triggers the specified exceptions.
 
-
-
 | Name | Exception | Description |
 |------|------|-------------|
 | `Status.OK` |  | Not an error; returned on success. |

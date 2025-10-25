@@ -2,9 +2,7 @@
 
 
 
-**Returns:** `string`---
-
-
+**Returns:** `string`
 
 -----
 
@@ -17,8 +15,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **id** | `string` |  |
----
-
 
 
 -----
@@ -27,9 +23,7 @@
 
 
 
-**Returns:** `string`---
-
-
+**Returns:** `string`
 
 -----
 
@@ -42,8 +36,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **designId** | `string` |  |
----
-
 
 
 -----
@@ -52,9 +44,7 @@
 
 
 
-**Returns:** `string`---
-
-
+**Returns:** `string`
 
 -----
 
@@ -67,8 +57,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **name** | `string` |  |
----
-
 
 
 -----
@@ -77,9 +65,7 @@
 
 
 
-**Returns:** `string`---
-
-
+**Returns:** `string`
 
 -----
 
@@ -92,8 +78,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **description** | `string` |  |
----
-
 
 
 -----
@@ -102,9 +86,7 @@
 
 
 
-**Returns:** `Date | null`---
-
-
+**Returns:** `Date | null`
 
 -----
 
@@ -117,8 +99,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **created** | `Date` |  |
----
-
 
 
 -----
@@ -127,9 +107,7 @@
 
 
 
-**Returns:** `Date | null`---
-
-
+**Returns:** `Date | null`
 
 -----
 
@@ -142,8 +120,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **updated** | `Date` |  |
----
-
 
 
 -----
@@ -152,9 +128,7 @@
 
 
 
-**Returns:** `PublishState`---
-
-
+**Returns:** `PublishState`
 
 -----
 
@@ -167,8 +141,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **publishState** | `PublishState` |  |
----
-
 
 
 -----
@@ -177,9 +149,7 @@
 
 
 
-**Returns:** `string | null`---
-
-
+**Returns:** `string | null`
 
 -----
 
@@ -192,8 +162,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **thumbnailUrl** | `string` |  |
----
-
 
 
 -----
@@ -209,9 +177,7 @@
 | **data** | `any` |  |
 
 
-**Returns:** `PlayElement`---
-
-
+**Returns:** `PlayElement`
 
 -----
 
@@ -219,9 +185,7 @@
 
 
 
-**Returns:** `any`---
-
-
+**Returns:** `any`
 
 -----
 

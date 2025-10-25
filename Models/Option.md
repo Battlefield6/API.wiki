@@ -15,9 +15,7 @@
 | **json** | `any` |  |
 
 
-**Returns:** `Option`---
-
-
+**Returns:** `Option`
 
 -----
 

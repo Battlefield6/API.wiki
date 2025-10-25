@@ -2,9 +2,7 @@
 
 
 
-**Returns:** `Map[]`---
-
-
+**Returns:** `Map[]`
 
 -----
 
@@ -17,8 +15,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **maps** | `Map[]` |  |
----
-
 
 
 -----
@@ -27,9 +23,7 @@
 
 
 
-**Returns:** `boolean`---
-
-
+**Returns:** `boolean`
 
 -----
 
@@ -42,8 +36,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | **mapRotation** | `any` |  |
----
-
 
 
 -----
@@ -52,9 +44,7 @@
 
 
 
-**Returns:** `any`---
-
-
+**Returns:** `any`
 
 -----
 

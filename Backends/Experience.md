@@ -9,9 +9,7 @@
 | **limit** *(optional)* | `number` |  (default: `10`) |
 
 
-**Returns:** `Promise<ListExperiencesResponse | null>`---
-
-
+**Returns:** `Promise<ListExperiencesResponse | null>`
 
 -----
 

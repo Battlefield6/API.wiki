@@ -4,9 +4,9 @@
 
 
 
-**Returns:** `Promise<Blueprint[] | null>`---
+**Returns:** `Promise<Blueprint[] | null>`
 
-
+---
 
 **Example:**
 
@@ -34,9 +34,9 @@ console.log('Blueprints:', blueprints);
 | **ids** | `BlueprintId[]` | Array of blueprint ids. |
 
 
-**Returns:** `Promise<Blueprint[] | null>`---
+**Returns:** `Promise<Blueprint[] | null>`
 
-
+---
 
 **Example:**
 
