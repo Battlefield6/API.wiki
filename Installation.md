@@ -4,6 +4,8 @@ The installation process is fairly simple and is handled by the package manager 
 npm install battlefield6-api
 ```
 
+After installation, you can directly switch to [Usage](Usage)!
+
 ## Development
 If you would like to contribute to this project, additional software must be installed:
 
