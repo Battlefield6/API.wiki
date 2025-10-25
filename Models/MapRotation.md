@@ -1,4 +1,4 @@
-## `getMaps(): Map[]`
+<details><summary>Tips for collapsed sections</summary>## `getMaps(): Map[]`
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-## `setMaps(maps): void`
+</details><details><summary>Tips for collapsed sections</summary>## `setMaps(maps): void`
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-## `isEmpty(): boolean`
+</details><details><summary>Tips for collapsed sections</summary>## `isEmpty(): boolean`
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-## `fromJSON(mapRotation): void`
+</details><details><summary>Tips for collapsed sections</summary>## `fromJSON(mapRotation): void`
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-## `toJSON(): any`
+</details><details><summary>Tips for collapsed sections</summary>## `toJSON(): any`
 
 
 
@@ -48,3 +48,4 @@
 
 -----
 
+</details>

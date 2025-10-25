@@ -4,7 +4,7 @@
 
 **Since:** 1.0.0
 
-## `fromJSON(json): Tag`
+<details><summary>Tips for collapsed sections</summary>## `fromJSON(json): Tag`
 
 
 
@@ -19,3 +19,4 @@
 
 -----
 
+</details>

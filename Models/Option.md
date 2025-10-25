@@ -4,7 +4,7 @@
 
 **Since:** 1.0.0
 
-## `fromJSON(json): Option`
+<details><summary>Tips for collapsed sections</summary>## `fromJSON(json): Option`
 
 
 
@@ -19,3 +19,4 @@
 
 -----
 
+</details>

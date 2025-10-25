@@ -21,7 +21,7 @@ new Team(teamId, capacity)
 
 ## Methods
 
-## `fromJSON(team): void`
+<details><summary>Tips for collapsed sections</summary>## `fromJSON(team): void`
 
 
 
@@ -34,7 +34,7 @@ new Team(teamId, capacity)
 
 -----
 
-## `toJSON(): any`
+</details><details><summary>Tips for collapsed sections</summary>## `toJSON(): any`
 
 
 
@@ -42,3 +42,4 @@ new Team(teamId, capacity)
 
 -----
 
+</details>

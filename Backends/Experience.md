@@ -1,4 +1,4 @@
-## `list(limit?): ListExperiencesResponse | null`
+<details><summary>Tips for collapsed sections</summary>## `list(limit?): ListExperiencesResponse | null`
 
 
 
@@ -13,3 +13,4 @@
 
 -----
 
+</details>

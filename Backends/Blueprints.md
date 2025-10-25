@@ -1,4 +1,4 @@
-## `list(): Blueprint[] | null`
+<details><summary>Tips for collapsed sections</summary>## `list(): Blueprint[] | null`
 
 > List all available blueprints.
 
@@ -21,7 +21,7 @@ console.log('Blueprints:', blueprints);
 
 -----
 
-## `get(ids): Blueprint[] | null`
+</details><details><summary>Tips for collapsed sections</summary>## `get(ids): Blueprint[] | null`
 
 > Get all blueprints by given id's.
 
@@ -54,3 +54,4 @@ console.log('Blueprints:', blueprints);
 
 -----
 
+</details>

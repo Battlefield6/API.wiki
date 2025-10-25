@@ -1,4 +1,4 @@
-## `getId(): string`
+<details><summary>Tips for collapsed sections</summary>## `getId(): string`
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-## `setId(id): void`
+</details><details><summary>Tips for collapsed sections</summary>## `setId(id): void`
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-## `getVersion(): string`
+</details><details><summary>Tips for collapsed sections</summary>## `getVersion(): string`
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-## `setVersion(commit): void`
+</details><details><summary>Tips for collapsed sections</summary>## `setVersion(commit): void`
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-## `getName(): string`
+</details><details><summary>Tips for collapsed sections</summary>## `getName(): string`
 
 
 
@@ -48,7 +48,7 @@
 
 -----
 
-## `setName(name): void`
+</details><details><summary>Tips for collapsed sections</summary>## `setName(name): void`
 
 
 
@@ -61,7 +61,7 @@
 
 -----
 
-## `getThumbnails(): string[]`
+</details><details><summary>Tips for collapsed sections</summary>## `getThumbnails(): string[]`
 
 
 
@@ -69,7 +69,7 @@
 
 -----
 
-## `setThumbnails(thumbnails): void`
+</details><details><summary>Tips for collapsed sections</summary>## `setThumbnails(thumbnails): void`
 
 
 
@@ -82,7 +82,7 @@
 
 -----
 
-## `getThumbnail(index): string`
+</details><details><summary>Tips for collapsed sections</summary>## `getThumbnail(index): string`
 
 
 
@@ -97,7 +97,7 @@
 
 -----
 
-## `addThumbnail(url): void`
+</details><details><summary>Tips for collapsed sections</summary>## `addThumbnail(url): void`
 
 
 
@@ -110,7 +110,7 @@
 
 -----
 
-## `removeThumbnail(index): void`
+</details><details><summary>Tips for collapsed sections</summary>## `removeThumbnail(index): void`
 
 
 
@@ -123,7 +123,7 @@
 
 -----
 
-## `fromJSON(print): Blueprint`
+</details><details><summary>Tips for collapsed sections</summary>## `fromJSON(print): Blueprint`
 
 
 
@@ -138,7 +138,7 @@
 
 -----
 
-## `toJSON(): any`
+</details><details><summary>Tips for collapsed sections</summary>## `toJSON(): any`
 
 
 
@@ -146,3 +146,4 @@
 
 -----
 
+</details>
