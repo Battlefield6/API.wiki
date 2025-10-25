@@ -1,3 +1,5 @@
+**Requires:** VIP
+
 <details><summary><pre lang="typescript">list(playElementId): ListModDataVersionsResponse | null</pre></summary>
 
 ###### Parameters
