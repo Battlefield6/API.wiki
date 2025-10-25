@@ -23,8 +23,6 @@ new Team(teamId, capacity)
 
 <details><summary><code lang="typescript">fromJSON(team): void</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -35,8 +33,6 @@ new Team(teamId, capacity)
 -----
 
 </details><details><summary><code lang="typescript">toJSON(): any</code></summary>
-
-
 
 **Returns:** `any`
 

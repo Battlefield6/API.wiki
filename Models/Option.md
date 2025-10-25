@@ -6,8 +6,6 @@
 
 <details><summary><code lang="typescript">fromJSON(json): Option</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |

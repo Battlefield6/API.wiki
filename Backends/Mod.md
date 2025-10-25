@@ -1,7 +1,5 @@
 <details><summary><code lang="typescript">list(playElementId): ListModDataVersionsResponse | null</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -14,8 +12,6 @@
 -----
 
 </details><details><summary><code lang="typescript">create(playElementId): CreateModDataVersionResponse | null</code></summary>
-
-
 
 **Parameters:**
 

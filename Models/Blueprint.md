@@ -1,14 +1,10 @@
 <details><summary><code lang="typescript">getId(): string</code></summary>
 
-
-
 **Returns:** `string`
 
 -----
 
 </details><details><summary><code lang="typescript">setId(id): void</code></summary>
-
-
 
 **Parameters:**
 
@@ -21,15 +17,11 @@
 
 </details><details><summary><code lang="typescript">getVersion(): string</code></summary>
 
-
-
 **Returns:** `string`
 
 -----
 
 </details><details><summary><code lang="typescript">setVersion(commit): void</code></summary>
-
-
 
 **Parameters:**
 
@@ -42,15 +34,11 @@
 
 </details><details><summary><code lang="typescript">getName(): string</code></summary>
 
-
-
 **Returns:** `string`
 
 -----
 
 </details><details><summary><code lang="typescript">setName(name): void</code></summary>
-
-
 
 **Parameters:**
 
@@ -63,15 +51,11 @@
 
 </details><details><summary><code lang="typescript">getThumbnails(): string[]</code></summary>
 
-
-
 **Returns:** `string[]`
 
 -----
 
 </details><details><summary><code lang="typescript">setThumbnails(thumbnails): void</code></summary>
-
-
 
 **Parameters:**
 
@@ -83,8 +67,6 @@
 -----
 
 </details><details><summary><code lang="typescript">getThumbnail(index): string</code></summary>
-
-
 
 **Parameters:**
 
@@ -99,8 +81,6 @@
 
 </details><details><summary><code lang="typescript">addThumbnail(url): void</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -112,8 +92,6 @@
 
 </details><details><summary><code lang="typescript">removeThumbnail(index): void</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -124,8 +102,6 @@
 -----
 
 </details><details><summary><code lang="typescript">fromJSON(print): Blueprint</code></summary>
-
-
 
 **Parameters:**
 
@@ -139,8 +115,6 @@
 -----
 
 </details><details><summary><code lang="typescript">toJSON(): any</code></summary>
-
-
 
 **Returns:** `any`
 

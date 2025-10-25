@@ -6,8 +6,6 @@
 
 <details><summary><code lang="typescript">fromJSON(json): Tag</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |

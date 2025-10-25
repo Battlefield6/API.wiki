@@ -1,7 +1,5 @@
 <details><summary><code lang="typescript">list(publishStates?, includeDenied?): PlayElement[] | null</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -15,8 +13,6 @@
 -----
 
 </details><details><summary><code lang="typescript">listV2(publishStates?, includeDenied?): GetOwnedPlayElementsResponseV2 | null</code></summary>
-
-
 
 **Parameters:**
 
@@ -32,8 +28,6 @@
 
 </details><details><summary><code lang="typescript">delete(playElementId): DeletePlayElementResponse | null</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -46,8 +40,6 @@
 -----
 
 </details><details><summary><code lang="typescript">create(data): PlayElementResponse | null</code></summary>
-
-
 
 **Parameters:**
 
@@ -62,8 +54,6 @@
 
 </details><details><summary><code lang="typescript">update(playElement): PlayElementResponse | null</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -76,8 +66,6 @@
 -----
 
 </details><details><summary><code lang="typescript">get(id, includeDenied?): PlayElement | null</code></summary>
-
-
 
 **Parameters:**
 

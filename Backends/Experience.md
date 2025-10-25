@@ -1,7 +1,5 @@
 <details><summary><code lang="typescript">list(limit?): ListExperiencesResponse | null</code></summary>
 
-
-
 **Parameters:**
 
 | Name | Type | Description |
