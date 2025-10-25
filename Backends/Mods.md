@@ -1,4 +1,4 @@
-> [!WARNING]
+> [!IMPORTANT]
 > This Backend requires following **Account-Status**:
 > **VIP**
 
