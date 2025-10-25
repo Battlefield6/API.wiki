@@ -1,7 +1,7 @@
 The installation process is fairly simple and is handled by the package manager `npm`:
 
 ```
-npm install battlefield6-api
+npm install --save battlefield6-api
 ```
 
 After installation, you can directly switch to [Usage](Usage)!
