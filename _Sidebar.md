@@ -1,24 +1,22 @@
-# Documentation
-
 ## Backends
 
-- [Blueprints](Backends/Blueprints.md)
-- [Experience](Backends/Experience.md)
-- [Mod](Backends/Mod.md)
-- [PlayElements](Backends/PlayElements.md)
+- [Blueprints](Blueprints)
+- [Experience](Experience)
+- [Mod](Mod)
+- [PlayElements](PlayElements)
 
 ## Models
 
-- [Blueprint](Models/Blueprint.md)
-- [Map](Models/Map.md)
-- [MapRotation](Models/MapRotation.md)
-- [Option](Models/Option.md)
-- [PlayElement](Models/PlayElement.md)
-- [Tag](Models/Tag.md)
-- [Team](Models/Team.md)
-- [TeamComposition](Models/TeamComposition.md)
+- [Blueprint](Blueprint)
+- [Map](Map)
+- [MapRotation](MapRotation)
+- [Option](Option)
+- [PlayElement](PlayElement)
+- [Tag](Tag)
+- [Team](Team)
+- [TeamComposition](TeamComposition)
 
-## Enums
+## Enum
 
-- [Status](Enums/Status.md)
+- [Status](Status)
 
