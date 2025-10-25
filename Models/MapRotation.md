@@ -13,8 +13,9 @@
 <table>
   <thead>
     <tr>
-      <th width="500px"> API</th>
-      <th width="500px">CLI</th>
+      <th width="30%">Name</th>
+      <th width="30%">Type</th>
+      <th width="40%">Description</th>
     </tr>
   </thead>
   <tbody>
@@ -52,8 +53,9 @@
 <table>
   <thead>
     <tr>
-      <th width="500px"> API</th>
-      <th width="500px">CLI</th>
+      <th width="30%">Name</th>
+      <th width="30%">Type</th>
+      <th width="40%">Description</th>
     </tr>
   </thead>
   <tbody>
