@@ -1,9 +1,6 @@
 ###### Backends
 
-- [Blueprints](Blueprints)
-- [Experience](Experience)
-- [Mod](Mod)
-- [PlayElements](PlayElements)
+<p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="Assets/Dark/Icons/Model.png#gh-dark-mode-only"><img alt="" valign="middle" src="Assets/Light/Icons/Model.png"></picture> <a href="Blueprints">Blueprints</a></p><p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="Assets/Dark/Icons/Model.png#gh-dark-mode-only"><img alt="" valign="middle" src="Assets/Light/Icons/Model.png"></picture> <a href="Experience">Experience</a></p><p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="Assets/Dark/Icons/Model.png#gh-dark-mode-only"><img alt="" valign="middle" src="Assets/Light/Icons/Model.png"></picture> <a href="Mod">Mod</a></p><p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="Assets/Dark/Icons/Model.png#gh-dark-mode-only"><img alt="" valign="middle" src="Assets/Light/Icons/Model.png"></picture> <a href="PlayElements">PlayElements</a></p>
 
 ###### Models
 
@@ -11,5 +8,4 @@
 
 ###### Enum
 
-- [Status](Status)
-
+<p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="Assets/Dark/Icons/Model.png#gh-dark-mode-only"><img alt="" valign="middle" src="Assets/Light/Icons/Model.png"></picture> <a href="Status">Status</a></p>
