@@ -10,7 +10,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**id**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>id</b></td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -26,7 +26,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**designId**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>designId</b></td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -42,7 +42,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**name**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>name</b></td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -58,7 +58,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**description**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>description</b></td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -74,7 +74,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**created**</td><td><pre copy="false" lang="typescript">Date</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>created</b></td><td><pre copy="false" lang="typescript">Date</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -90,7 +90,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**updated**</td><td><pre copy="false" lang="typescript">Date</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>updated</b></td><td><pre copy="false" lang="typescript">Date</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -106,7 +106,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**publishState**</td><td><pre copy="false" lang="typescript">PublishState</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>publishState</b></td><td><pre copy="false" lang="typescript">PublishState</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -122,7 +122,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**thumbnailUrl**</td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>thumbnailUrl</b></td><td><pre copy="false" lang="typescript">string</pre></td><td></td></tr></tr></tbody></table>
 
 -----
 
@@ -130,7 +130,7 @@
 
 **Parameters:**
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td>**data**</td><td><pre copy="false" lang="typescript">any</pre></td><td></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>data</b></td><td><pre copy="false" lang="typescript">any</pre></td><td></td></tr></tr></tbody></table>
 
 **Returns:**
 
