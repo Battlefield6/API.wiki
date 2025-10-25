@@ -31,7 +31,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **map** | <pre copy="false" lang="typescript">any</pre> |  |
 

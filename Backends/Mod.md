@@ -23,7 +23,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **playElementId** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -59,7 +61,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **playElementId** | <pre copy="false" lang="typescript">string</pre> |  |
 

@@ -31,7 +31,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **id** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -71,7 +73,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **commit** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -111,7 +115,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **name** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -151,7 +157,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **thumbnails** | <pre copy="false" lang="typescript">string[]</pre> |  |
 
@@ -183,7 +191,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **index** | <pre copy="false" lang="typescript">number</pre> |  |
 
@@ -219,7 +229,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **url** | <pre copy="false" lang="typescript">string</pre> |  |
 
@@ -251,7 +263,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **index** | <pre copy="false" lang="typescript">number</pre> |  |
 
@@ -283,7 +297,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **print** | <pre copy="false" lang="typescript">any</pre> |  |
 

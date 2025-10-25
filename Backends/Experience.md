@@ -23,7 +23,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **limit** *(optional)* | <pre copy="false" lang="typescript">number</pre> |  (default: `10`) |
 

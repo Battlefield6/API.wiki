@@ -31,7 +31,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **maps** | <pre copy="false" lang="typescript">Map[]</pre> |  |
 
@@ -71,7 +73,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **mapRotation** | <pre copy="false" lang="typescript">any</pre> |  |
 

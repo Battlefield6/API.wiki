@@ -23,7 +23,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **publishStates** *(optional)* | <pre copy="false" lang="typescript">PublishState[]</pre> |  (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
 | **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
@@ -60,7 +62,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **publishStates** *(optional)* | <pre copy="false" lang="typescript">PublishState[]</pre> |  (default: `[]`) |
 | **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
@@ -97,7 +101,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **playElementId** | <pre copy="false" lang="typescript">string | PlayElement</pre> |  |
 
@@ -133,7 +139,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **data** | <pre copy="false" lang="typescript">any</pre> |  |
 
@@ -169,7 +177,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **playElement** | <pre copy="false" lang="typescript">PlayElement</pre> |  |
 
@@ -205,7 +215,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **id** | <pre copy="false" lang="typescript">string</pre> |  |
 | **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |

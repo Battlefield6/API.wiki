@@ -32,7 +32,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **teamId** *(optional)* | <pre copy="false" lang="typescript">number</pre> |  (default: `0`) |
 | **capacity** *(optional)* | <pre copy="false" lang="typescript">number</pre> |  (default: `0`) |
@@ -65,7 +67,9 @@
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **team** | <pre copy="false" lang="typescript">any</pre> |  |
 

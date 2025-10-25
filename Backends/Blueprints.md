@@ -44,7 +44,9 @@ console.log('Blueprints:', blueprints);
 </tr>
 
   </tbody>
-</table>| Name | Type | Description |
+</table>
+
+| Name | Type | Description |
 |------|------|-------------|
 | **ids** | <pre copy="false" lang="typescript">BlueprintId[]</pre> | Array of blueprint ids. |
 
