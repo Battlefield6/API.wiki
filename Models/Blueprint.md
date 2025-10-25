@@ -14,7 +14,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>id</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top"></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>id</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top">The ID of the blueprint.</td></tr></tr></tbody></table>
 
 -----
 
@@ -30,7 +30,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>commit</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top"></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>commit</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top">The version (`SHA-256` commit version) of the blueprint.</td></tr></tr></tbody></table>
 
 -----
 
@@ -82,7 +82,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>url</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top"></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>url</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top">The URL of the thumbnail to add.</td></tr></tr></tbody></table>
 
 -----
 
@@ -90,7 +90,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>index</b></td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top"></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>index</b></td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top">The index of the thumbnail to delete.</td></tr></tr></tbody></table>
 
 -----
 
@@ -98,7 +98,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>print</b></td><td valign="top"><pre copy="false" lang="typescript">any</pre></td><td valign="top"></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>print</b></td><td valign="top"><pre copy="false" lang="typescript">any</pre></td><td valign="top">The JSON data to convert.</td></tr></tr></tbody></table>
 
 ###### Returns
 
