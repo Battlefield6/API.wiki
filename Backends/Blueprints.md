@@ -1,4 +1,4 @@
-<details><summary style="list-style: none;"><pre lang="typescript">list(): Blueprint[] | null</pre></summary><br /><p>List all available blueprints.</p>
+<details><summary>List all available blueprints.<pre lang="typescript">list(): Blueprint[] | null</pre></summary><br /><p>List all available blueprints.</p>
 
 
 
@@ -19,7 +19,7 @@ console.log('Blueprints:', blueprints);
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">get(ids): Blueprint[] | null</pre></summary><br /><p>Get all blueprints by given id's.</p>
+</details><details><summary>Get all blueprints by given id's.<pre lang="typescript">get(ids): Blueprint[] | null</pre></summary><br /><p>Get all blueprints by given id's.</p>
 
 
 

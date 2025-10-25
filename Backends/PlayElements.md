@@ -1,4 +1,4 @@
-<details><summary style="list-style: none;"><pre lang="typescript">list(publishStates?, includeDenied?): PlayElement[] | null</pre></summary>
+<details><summary><pre lang="typescript">list(publishStates?, includeDenied?): PlayElement[] | null</pre></summary>
 
 **Parameters:**
 
@@ -12,7 +12,7 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">listV2(publishStates?, includeDenied?): GetOwnedPlayElementsResponseV2 | null</pre></summary>
+</details><details><summary><pre lang="typescript">listV2(publishStates?, includeDenied?): GetOwnedPlayElementsResponseV2 | null</pre></summary>
 
 **Parameters:**
 
@@ -26,7 +26,7 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">delete(playElementId): DeletePlayElementResponse | null</pre></summary>
+</details><details><summary><pre lang="typescript">delete(playElementId): DeletePlayElementResponse | null</pre></summary>
 
 **Parameters:**
 
@@ -39,7 +39,7 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">create(data): PlayElementResponse | null</pre></summary>
+</details><details><summary><pre lang="typescript">create(data): PlayElementResponse | null</pre></summary>
 
 **Parameters:**
 
@@ -52,7 +52,7 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">update(playElement): PlayElementResponse | null</pre></summary>
+</details><details><summary><pre lang="typescript">update(playElement): PlayElementResponse | null</pre></summary>
 
 **Parameters:**
 
@@ -65,7 +65,7 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">get(id, includeDenied?): PlayElement | null</pre></summary>
+</details><details><summary><pre lang="typescript">get(id, includeDenied?): PlayElement | null</pre></summary>
 
 **Parameters:**
 

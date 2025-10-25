@@ -1,10 +1,10 @@
-<details><summary style="list-style: none;"><pre lang="typescript">getId(): string</pre></summary>
+<details><summary><pre lang="typescript">getId(): string</pre></summary>
 
 **Returns:** `string`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setId(id): void</pre></summary>
+</details><details><summary><pre lang="typescript">setId(id): void</pre></summary>
 
 **Parameters:**
 
@@ -15,13 +15,13 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">getDesignId(): string</pre></summary>
+</details><details><summary><pre lang="typescript">getDesignId(): string</pre></summary>
 
 **Returns:** `string`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setDesignId(designId): void</pre></summary>
+</details><details><summary><pre lang="typescript">setDesignId(designId): void</pre></summary>
 
 **Parameters:**
 
@@ -32,13 +32,13 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">getName(): string</pre></summary>
+</details><details><summary><pre lang="typescript">getName(): string</pre></summary>
 
 **Returns:** `string`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setName(name): void</pre></summary>
+</details><details><summary><pre lang="typescript">setName(name): void</pre></summary>
 
 **Parameters:**
 
@@ -49,13 +49,13 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">getDescription(): string</pre></summary>
+</details><details><summary><pre lang="typescript">getDescription(): string</pre></summary>
 
 **Returns:** `string`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setDescription(description): void</pre></summary>
+</details><details><summary><pre lang="typescript">setDescription(description): void</pre></summary>
 
 **Parameters:**
 
@@ -66,13 +66,13 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">getCreated(): Date | null</pre></summary>
+</details><details><summary><pre lang="typescript">getCreated(): Date | null</pre></summary>
 
 **Returns:** `Date | null`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setCreated(created): void</pre></summary>
+</details><details><summary><pre lang="typescript">setCreated(created): void</pre></summary>
 
 **Parameters:**
 
@@ -83,13 +83,13 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">getUpdated(): Date | null</pre></summary>
+</details><details><summary><pre lang="typescript">getUpdated(): Date | null</pre></summary>
 
 **Returns:** `Date | null`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setUpdated(updated): void</pre></summary>
+</details><details><summary><pre lang="typescript">setUpdated(updated): void</pre></summary>
 
 **Parameters:**
 
@@ -100,13 +100,13 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">getPublishState(): PublishState</pre></summary>
+</details><details><summary><pre lang="typescript">getPublishState(): PublishState</pre></summary>
 
 **Returns:** `PublishState`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setPublishState(publishState): void</pre></summary>
+</details><details><summary><pre lang="typescript">setPublishState(publishState): void</pre></summary>
 
 **Parameters:**
 
@@ -117,13 +117,13 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">getThumbnailUrl(): string | null</pre></summary>
+</details><details><summary><pre lang="typescript">getThumbnailUrl(): string | null</pre></summary>
 
 **Returns:** `string | null`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setThumbnailUrl(thumbnailUrl): void</pre></summary>
+</details><details><summary><pre lang="typescript">setThumbnailUrl(thumbnailUrl): void</pre></summary>
 
 **Parameters:**
 
@@ -134,7 +134,7 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">fromJSON(data): PlayElement</pre></summary>
+</details><details><summary><pre lang="typescript">fromJSON(data): PlayElement</pre></summary>
 
 **Parameters:**
 
@@ -147,7 +147,7 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">toJSON(): any</pre></summary>
+</details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
 **Returns:** `any`
 

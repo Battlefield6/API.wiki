@@ -1,10 +1,10 @@
-<details><summary style="list-style: none;"><pre lang="typescript">getTeams(): Team[]</pre></summary>
+<details><summary><pre lang="typescript">getTeams(): Team[]</pre></summary>
 
 **Returns:** `Team[]`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">setTeams(teams): void</pre></summary>
+</details><details><summary><pre lang="typescript">setTeams(teams): void</pre></summary>
 
 **Parameters:**
 
@@ -15,13 +15,13 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">isEmpty(): boolean</pre></summary>
+</details><details><summary><pre lang="typescript">isEmpty(): boolean</pre></summary>
 
 **Returns:** `boolean`
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">fromJSON(mapRotation): void</pre></summary>
+</details><details><summary><pre lang="typescript">fromJSON(mapRotation): void</pre></summary>
 
 **Parameters:**
 
@@ -32,7 +32,7 @@
 
 -----
 
-</details><details><summary style="list-style: none;"><pre lang="typescript">toJSON(): any</pre></summary>
+</details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
 **Returns:** `any`
 

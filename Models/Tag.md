@@ -4,7 +4,7 @@
 
 **Since:** 1.0.0
 
-<details><summary style="list-style: none;"><pre lang="typescript">fromJSON(json): Tag</pre></summary>
+<details><summary><pre lang="typescript">fromJSON(json): Tag</pre></summary>
 
 **Parameters:**
 
