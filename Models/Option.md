@@ -4,7 +4,7 @@
 
 **Since:** 1.0.0
 
-<details><summary>Tips for collapsed sections</summary>## `fromJSON(json): Option`
+<details><summary>`fromJSON(json): Option`</summary>
 
 
 

@@ -1,4 +1,4 @@
-<details><summary>Tips for collapsed sections</summary>## `toJSON(): any`
+<details><summary>`toJSON(): any`</summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `fromJSON(map): void`
+</details><details><summary>`fromJSON(map): void`</summary>
 
 
 

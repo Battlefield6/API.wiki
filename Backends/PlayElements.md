@@ -1,4 +1,4 @@
-<details><summary>Tips for collapsed sections</summary>## `list(publishStates?, includeDenied?): PlayElement[] | null`
+<details><summary>`list(publishStates?, includeDenied?): PlayElement[] | null`</summary>
 
 
 
@@ -14,7 +14,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `listV2(publishStates?, includeDenied?): GetOwnedPlayElementsResponseV2 | null`
+</details><details><summary>`listV2(publishStates?, includeDenied?): GetOwnedPlayElementsResponseV2 | null`</summary>
 
 
 
@@ -30,7 +30,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `delete(playElementId): DeletePlayElementResponse | null`
+</details><details><summary>`delete(playElementId): DeletePlayElementResponse | null`</summary>
 
 
 
@@ -45,7 +45,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `create(data): PlayElementResponse | null`
+</details><details><summary>`create(data): PlayElementResponse | null`</summary>
 
 
 
@@ -60,7 +60,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `update(playElement): PlayElementResponse | null`
+</details><details><summary>`update(playElement): PlayElementResponse | null`</summary>
 
 
 
@@ -75,7 +75,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `get(id, includeDenied?): PlayElement | null`
+</details><details><summary>`get(id, includeDenied?): PlayElement | null`</summary>
 
 
 

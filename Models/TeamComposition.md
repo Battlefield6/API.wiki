@@ -1,4 +1,4 @@
-<details><summary>Tips for collapsed sections</summary>## `getTeams(): Team[]`
+<details><summary>`getTeams(): Team[]`</summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setTeams(teams): void`
+</details><details><summary>`setTeams(teams): void`</summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `isEmpty(): boolean`
+</details><details><summary>`isEmpty(): boolean`</summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `fromJSON(mapRotation): void`
+</details><details><summary>`fromJSON(mapRotation): void`</summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `toJSON(): any`
+</details><details><summary>`toJSON(): any`</summary>
 
 
 

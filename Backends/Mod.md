@@ -1,4 +1,4 @@
-<details><summary>Tips for collapsed sections</summary>## `list(playElementId): ListModDataVersionsResponse | null`
+<details><summary>`list(playElementId): ListModDataVersionsResponse | null`</summary>
 
 
 
@@ -13,7 +13,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `create(playElementId): CreateModDataVersionResponse | null`
+</details><details><summary>`create(playElementId): CreateModDataVersionResponse | null`</summary>
 
 
 

@@ -4,7 +4,7 @@
 
 **Since:** 1.0.0
 
-<details><summary>Tips for collapsed sections</summary>## `fromJSON(json): Tag`
+<details><summary>`fromJSON(json): Tag`</summary>
 
 
 

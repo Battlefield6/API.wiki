@@ -1,4 +1,4 @@
-<details><summary>Tips for collapsed sections</summary>## `getId(): string`
+<details><summary>`getId(): string`</summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setId(id): void`
+</details><details><summary>`setId(id): void`</summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getVersion(): string`
+</details><details><summary>`getVersion(): string`</summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setVersion(commit): void`
+</details><details><summary>`setVersion(commit): void`</summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getName(): string`
+</details><details><summary>`getName(): string`</summary>
 
 
 
@@ -48,7 +48,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setName(name): void`
+</details><details><summary>`setName(name): void`</summary>
 
 
 
@@ -61,7 +61,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getThumbnails(): string[]`
+</details><details><summary>`getThumbnails(): string[]`</summary>
 
 
 
@@ -69,7 +69,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setThumbnails(thumbnails): void`
+</details><details><summary>`setThumbnails(thumbnails): void`</summary>
 
 
 
@@ -82,7 +82,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getThumbnail(index): string`
+</details><details><summary>`getThumbnail(index): string`</summary>
 
 
 
@@ -97,7 +97,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `addThumbnail(url): void`
+</details><details><summary>`addThumbnail(url): void`</summary>
 
 
 
@@ -110,7 +110,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `removeThumbnail(index): void`
+</details><details><summary>`removeThumbnail(index): void`</summary>
 
 
 
@@ -123,7 +123,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `fromJSON(print): Blueprint`
+</details><details><summary>`fromJSON(print): Blueprint`</summary>
 
 
 
@@ -138,7 +138,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `toJSON(): any`
+</details><details><summary>`toJSON(): any`</summary>
 
 
 

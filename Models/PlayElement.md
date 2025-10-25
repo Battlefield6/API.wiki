@@ -1,4 +1,4 @@
-<details><summary>Tips for collapsed sections</summary>## `getId(): string`
+<details><summary>`getId(): string`</summary>
 
 
 
@@ -6,7 +6,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setId(id): void`
+</details><details><summary>`setId(id): void`</summary>
 
 
 
@@ -19,7 +19,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getDesignId(): string`
+</details><details><summary>`getDesignId(): string`</summary>
 
 
 
@@ -27,7 +27,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setDesignId(designId): void`
+</details><details><summary>`setDesignId(designId): void`</summary>
 
 
 
@@ -40,7 +40,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getName(): string`
+</details><details><summary>`getName(): string`</summary>
 
 
 
@@ -48,7 +48,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setName(name): void`
+</details><details><summary>`setName(name): void`</summary>
 
 
 
@@ -61,7 +61,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getDescription(): string`
+</details><details><summary>`getDescription(): string`</summary>
 
 
 
@@ -69,7 +69,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setDescription(description): void`
+</details><details><summary>`setDescription(description): void`</summary>
 
 
 
@@ -82,7 +82,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getCreated(): Date | null`
+</details><details><summary>`getCreated(): Date | null`</summary>
 
 
 
@@ -90,7 +90,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setCreated(created): void`
+</details><details><summary>`setCreated(created): void`</summary>
 
 
 
@@ -103,7 +103,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getUpdated(): Date | null`
+</details><details><summary>`getUpdated(): Date | null`</summary>
 
 
 
@@ -111,7 +111,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setUpdated(updated): void`
+</details><details><summary>`setUpdated(updated): void`</summary>
 
 
 
@@ -124,7 +124,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getPublishState(): PublishState`
+</details><details><summary>`getPublishState(): PublishState`</summary>
 
 
 
@@ -132,7 +132,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setPublishState(publishState): void`
+</details><details><summary>`setPublishState(publishState): void`</summary>
 
 
 
@@ -145,7 +145,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `getThumbnailUrl(): string | null`
+</details><details><summary>`getThumbnailUrl(): string | null`</summary>
 
 
 
@@ -153,7 +153,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `setThumbnailUrl(thumbnailUrl): void`
+</details><details><summary>`setThumbnailUrl(thumbnailUrl): void`</summary>
 
 
 
@@ -166,7 +166,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `fromJSON(data): PlayElement`
+</details><details><summary>`fromJSON(data): PlayElement`</summary>
 
 
 
@@ -181,7 +181,7 @@
 
 -----
 
-</details><details><summary>Tips for collapsed sections</summary>## `toJSON(): any`
+</details><details><summary>`toJSON(): any`</summary>
 
 
 
