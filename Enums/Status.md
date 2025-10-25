@@ -2,7 +2,7 @@ Represents the status of a `gRPC` request, is used internally, and triggers the 
 
 | Name | Exception | Description |
 |------|------|-------------|
-| `Status.OK` | `` | Not an error; returned on success. |
+| `Status.OK` |  | Not an error; returned on success. |
 | `Status.CANCELLED` | `CancelledException` | The operation was cancelled, typically by the caller. |
 | `Status.UNKNOWN` | `UnknownException` | Unknown error. For example, this error may be returned when a Status value received from another address space belongs to an error space that is not known in this address space. Also errors raised by APIs that do not return enough error information may be converted to this error. |
 | `Status.INVALID_ARGUMENT` | `InvalidArgumentException` | The client specified an invalid argument. Note that this differs from `FAILED_PRECONDITION`. `INVALID_ARGUMENT` indicates arguments that are problematic regardless of the state of the system (e.g., a malformed file name). |
