@@ -1,4 +1,4 @@
-## {% octicon "plus" %} Backends
+## Backends
 
 - [Blueprints](Blueprints)
 - [Experience](Experience)
