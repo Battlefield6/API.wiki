@@ -15,8 +15,8 @@ new Team(teamId, capacity)
 
 | Name | Type | Description |
 |------|------|-------------|
-| `teamId` *(optional)* | `number` | - (default: `0`) |
-| `capacity` *(optional)* | `number` | - (default: `0`) |
+| **teamId** *(optional)* | `number` | - (default: `0`) |
+| **capacity** *(optional)* | `number` | - (default: `0`) |
 
 
 ## Methods
@@ -29,7 +29,7 @@ new Team(teamId, capacity)
 
 | Name | Type | Description |
 |------|------|-------------|
-| `team` | `any` | - |
+| **team** | `any` | - |
 ---
 
 

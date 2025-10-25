@@ -12,7 +12,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `json` | `any` | - |
+| **json** | `any` | - |
 
 
 **Returns:** `Tag`---

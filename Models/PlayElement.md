@@ -16,7 +16,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `id` | `string` | - |
+| **id** | `string` | - |
 ---
 
 
@@ -41,7 +41,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `designId` | `string` | - |
+| **designId** | `string` | - |
 ---
 
 
@@ -66,7 +66,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `name` | `string` | - |
+| **name** | `string` | - |
 ---
 
 
@@ -91,7 +91,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `description` | `string` | - |
+| **description** | `string` | - |
 ---
 
 
@@ -116,7 +116,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `created` | `Date` | - |
+| **created** | `Date` | - |
 ---
 
 
@@ -141,7 +141,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `updated` | `Date` | - |
+| **updated** | `Date` | - |
 ---
 
 
@@ -166,7 +166,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `publishState` | `PublishState` | - |
+| **publishState** | `PublishState` | - |
 ---
 
 
@@ -191,7 +191,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `thumbnailUrl` | `string` | - |
+| **thumbnailUrl** | `string` | - |
 ---
 
 
@@ -206,7 +206,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| `data` | `any` | - |
+| **data** | `any` | - |
 
 
 **Returns:** `PlayElement`---

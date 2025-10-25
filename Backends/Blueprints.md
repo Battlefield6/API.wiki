@@ -31,7 +31,7 @@ console.log('Blueprints:', blueprints);
 
 | Name | Type | Description |
 |------|------|-------------|
-| `ids` | `BlueprintId[]` | Array of blueprint ids. |
+| **ids** | `BlueprintId[]` | Array of blueprint ids. |
 
 
 **Returns:** `Promise<Blueprint[] | null>`---
