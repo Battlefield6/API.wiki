@@ -9,7 +9,7 @@ console.log('Blueprints:', blueprints);
 ```
 
 ### Result
-An Array of [`Blueprint`](Blueprint.md) objects.
+An Array of [`Blueprint`](Blueprint) objects.
 ```typescript
 Blueprint {
     id:         '1708532954162',
