@@ -11,7 +11,7 @@
     </tr>
   </thead>
   <tbody>
-  <tr width="600px">
+  <tr width="100%">
       <td>
 
 
@@ -47,7 +47,7 @@
     </tr>
   </thead>
   <tbody>
-  <tr width="600px">
+  <tr width="100%">
       <td>
 
 
