@@ -21,8 +21,6 @@ new Team(teamId, capacity)
 
 ## Methods
 
------
-
 ## `fromJSON(team): void`
 
 
@@ -45,4 +43,6 @@ new Team(teamId, capacity)
 **Returns:** `any`---
 
 
+
+-----
 

@@ -4,8 +4,6 @@
 
 **Since:** 1.0.0
 
------
-
 ## `fromJSON(json): Tag`
 
 
@@ -20,4 +18,6 @@
 **Returns:** `Tag`---
 
 
+
+-----
 

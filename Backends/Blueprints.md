@@ -1,5 +1,3 @@
------
-
 ## `list(): Blueprint[] | null`
 
 > List all available blueprints.
@@ -53,4 +51,6 @@ const blueprints = await Blueprints.get([{
 console.log('Blueprints:', blueprints);
 ```
 
+
+-----
 
