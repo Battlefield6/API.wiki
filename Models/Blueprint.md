@@ -94,11 +94,11 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary>Converts the received JSON data into a Blueprint object.<pre lang="typescript">fromJSON(print): Blueprint</pre></summary>
+</details><details><summary>Converts the received JSON data into a Blueprint object.<pre lang="typescript">fromJSON(json): Blueprint</pre></summary>
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>print</b></td><td valign="top"><pre copy="false" lang="typescript">any</pre></td><td valign="top">The JSON data to convert.</td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>json</b></td><td valign="top"><pre copy="false" lang="typescript">any</pre></td><td valign="top">The JSON data to convert.</td></tr></tr></tbody></table>
 
 ###### Returns
 
