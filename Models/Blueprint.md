@@ -10,17 +10,10 @@
 
 **Parameters:**
 
-<table>
-  <thead>
-    <tr>
-      <th width="30%">Name</th>
-      <th width="30%">Type</th>
-      <th width="40%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr width="100%">
-      <td>
+<table>  <thead>    <tr>      <th width="500px">Name</th>
+      <th width="500px">Type</th>
+      <th width="500px">Description</th>
+    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
 
 
 </td>
@@ -52,17 +45,10 @@
 
 **Parameters:**
 
-<table>
-  <thead>
-    <tr>
-      <th width="30%">Name</th>
-      <th width="30%">Type</th>
-      <th width="40%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr width="100%">
-      <td>
+<table>  <thead>    <tr>      <th width="500px">Name</th>
+      <th width="500px">Type</th>
+      <th width="500px">Description</th>
+    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
 
 
 </td>
@@ -94,17 +80,10 @@
 
 **Parameters:**
 
-<table>
-  <thead>
-    <tr>
-      <th width="30%">Name</th>
-      <th width="30%">Type</th>
-      <th width="40%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr width="100%">
-      <td>
+<table>  <thead>    <tr>      <th width="500px">Name</th>
+      <th width="500px">Type</th>
+      <th width="500px">Description</th>
+    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
 
 
 </td>
@@ -136,17 +115,10 @@
 
 **Parameters:**
 
-<table>
-  <thead>
-    <tr>
-      <th width="30%">Name</th>
-      <th width="30%">Type</th>
-      <th width="40%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr width="100%">
-      <td>
+<table>  <thead>    <tr>      <th width="500px">Name</th>
+      <th width="500px">Type</th>
+      <th width="500px">Description</th>
+    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
 
 
 </td>
@@ -170,17 +142,10 @@
 
 **Parameters:**
 
-<table>
-  <thead>
-    <tr>
-      <th width="30%">Name</th>
-      <th width="30%">Type</th>
-      <th width="40%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr width="100%">
-      <td>
+<table>  <thead>    <tr>      <th width="500px">Name</th>
+      <th width="500px">Type</th>
+      <th width="500px">Description</th>
+    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
 
 
 </td>
@@ -208,17 +173,10 @@
 
 **Parameters:**
 
-<table>
-  <thead>
-    <tr>
-      <th width="30%">Name</th>
-      <th width="30%">Type</th>
-      <th width="40%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr width="100%">
-      <td>
+<table>  <thead>    <tr>      <th width="500px">Name</th>
+      <th width="500px">Type</th>
+      <th width="500px">Description</th>
+    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
 
 
 </td>
@@ -242,17 +200,10 @@
 
 **Parameters:**
 
-<table>
-  <thead>
-    <tr>
-      <th width="30%">Name</th>
-      <th width="30%">Type</th>
-      <th width="40%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr width="100%">
-      <td>
+<table>  <thead>    <tr>      <th width="500px">Name</th>
+      <th width="500px">Type</th>
+      <th width="500px">Description</th>
+    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
 
 
 </td>
@@ -276,17 +227,10 @@
 
 **Parameters:**
 
-<table>
-  <thead>
-    <tr>
-      <th width="30%">Name</th>
-      <th width="30%">Type</th>
-      <th width="40%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-  <tr width="100%">
-      <td>
+<table>  <thead>    <tr>      <th width="500px">Name</th>
+      <th width="500px">Type</th>
+      <th width="500px">Description</th>
+    </tr>  </thead>  <tbody>  <tr width="600px"">      <td>
 
 
 </td>
