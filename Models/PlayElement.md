@@ -12,7 +12,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **id** | <pre lang="typescript">string</pre> |  |
+| **id** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -31,7 +31,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **designId** | <pre lang="typescript">string</pre> |  |
+| **designId** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -50,7 +50,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **name** | <pre lang="typescript">string</pre> |  |
+| **name** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -69,7 +69,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **description** | <pre lang="typescript">string</pre> |  |
+| **description** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -88,7 +88,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **created** | <pre lang="typescript">Date</pre> |  |
+| **created** | <pre copy="false" lang="typescript">Date</pre> |  |
 
 
 -----
@@ -107,7 +107,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **updated** | <pre lang="typescript">Date</pre> |  |
+| **updated** | <pre copy="false" lang="typescript">Date</pre> |  |
 
 
 -----
@@ -126,7 +126,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **publishState** | <pre lang="typescript">PublishState</pre> |  |
+| **publishState** | <pre copy="false" lang="typescript">PublishState</pre> |  |
 
 
 -----
@@ -145,7 +145,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **thumbnailUrl** | <pre lang="typescript">string</pre> |  |
+| **thumbnailUrl** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -156,7 +156,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **data** | <pre lang="typescript">any</pre> |  |
+| **data** | <pre copy="false" lang="typescript">any</pre> |  |
 
 
 **Returns:**

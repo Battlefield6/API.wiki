@@ -10,7 +10,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **json** | <pre lang="typescript">any</pre> |  |
+| **json** | <pre copy="false" lang="typescript">any</pre> |  |
 
 
 **Returns:**

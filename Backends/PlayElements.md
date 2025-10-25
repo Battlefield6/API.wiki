@@ -4,8 +4,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **publishStates** *(optional)* | <pre lang="typescript">PublishState[]</pre> |  (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
-| **includeDenied** *(optional)* | <pre lang="typescript">boolean</pre> |  (default: `false`) |
+| **publishStates** *(optional)* | <pre copy="false" lang="typescript">PublishState[]</pre> |  (default: `[ PublishState.ARCHIVED, PublishState.DRAFT, PublishState.PUBLISHED ]`) |
+| **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
 
 
 **Returns:**
@@ -20,8 +20,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **publishStates** *(optional)* | <pre lang="typescript">PublishState[]</pre> |  (default: `[]`) |
-| **includeDenied** *(optional)* | <pre lang="typescript">boolean</pre> |  (default: `false`) |
+| **publishStates** *(optional)* | <pre copy="false" lang="typescript">PublishState[]</pre> |  (default: `[]`) |
+| **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
 
 
 **Returns:**
@@ -36,7 +36,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **playElementId** | <pre lang="typescript">string | PlayElement</pre> |  |
+| **playElementId** | <pre copy="false" lang="typescript">string | PlayElement</pre> |  |
 
 
 **Returns:**
@@ -51,7 +51,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **data** | <pre lang="typescript">any</pre> |  |
+| **data** | <pre copy="false" lang="typescript">any</pre> |  |
 
 
 **Returns:**
@@ -66,7 +66,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **playElement** | <pre lang="typescript">PlayElement</pre> |  |
+| **playElement** | <pre copy="false" lang="typescript">PlayElement</pre> |  |
 
 
 **Returns:**
@@ -81,8 +81,8 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **id** | <pre lang="typescript">string</pre> |  |
-| **includeDenied** *(optional)* | <pre lang="typescript">boolean</pre> |  (default: `false`) |
+| **id** | <pre copy="false" lang="typescript">string</pre> |  |
+| **includeDenied** *(optional)* | <pre copy="false" lang="typescript">boolean</pre> |  (default: `false`) |
 
 
 **Returns:**

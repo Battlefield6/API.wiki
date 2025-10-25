@@ -12,7 +12,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **maps** | <pre lang="typescript">Map[]</pre> |  |
+| **maps** | <pre copy="false" lang="typescript">Map[]</pre> |  |
 
 
 -----
@@ -31,7 +31,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **mapRotation** | <pre lang="typescript">any</pre> |  |
+| **mapRotation** | <pre copy="false" lang="typescript">any</pre> |  |
 
 
 -----

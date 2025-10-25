@@ -12,7 +12,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **id** | <pre lang="typescript">string</pre> |  |
+| **id** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -31,7 +31,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **commit** | <pre lang="typescript">string</pre> |  |
+| **commit** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -50,7 +50,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **name** | <pre lang="typescript">string</pre> |  |
+| **name** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -69,7 +69,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **thumbnails** | <pre lang="typescript">string[]</pre> |  |
+| **thumbnails** | <pre copy="false" lang="typescript">string[]</pre> |  |
 
 
 -----
@@ -80,7 +80,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **index** | <pre lang="typescript">number</pre> |  |
+| **index** | <pre copy="false" lang="typescript">number</pre> |  |
 
 
 **Returns:**
@@ -95,7 +95,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **url** | <pre lang="typescript">string</pre> |  |
+| **url** | <pre copy="false" lang="typescript">string</pre> |  |
 
 
 -----
@@ -106,7 +106,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **index** | <pre lang="typescript">number</pre> |  |
+| **index** | <pre copy="false" lang="typescript">number</pre> |  |
 
 
 -----
@@ -117,7 +117,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **print** | <pre lang="typescript">any</pre> |  |
+| **print** | <pre copy="false" lang="typescript">any</pre> |  |
 
 
 **Returns:**

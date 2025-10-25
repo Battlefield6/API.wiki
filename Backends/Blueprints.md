@@ -25,7 +25,7 @@ console.log('Blueprints:', blueprints);
 
 | Name | Type | Description |
 |------|------|-------------|
-| **ids** | <pre lang="typescript">BlueprintId[]</pre> | Array of blueprint ids. |
+| **ids** | <pre copy="false" lang="typescript">BlueprintId[]</pre> | Array of blueprint ids. |
 
 
 **Returns:**

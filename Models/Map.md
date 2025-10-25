@@ -12,7 +12,7 @@
 
 | Name | Type | Description |
 |------|------|-------------|
-| **map** | <pre lang="typescript">any</pre> |  |
+| **map** | <pre copy="false" lang="typescript">any</pre> |  |
 
 
 -----
