@@ -1,6 +1,5 @@
 > [!IMPORTANT]
 > This Backend requires following **Account-Status**:
-
 > <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Battlefield6/API/wiki/Assets/Dark/Icons/VIP.png#gh-dark-mode-only"><img alt="" valign="middle" title="" src="https://github.com/Battlefield6/API/wiki/Assets/Light/Icons/VIP.png"></picture>
 
 <details><summary><pre lang="typescript">list(playElementId): ListModDataVersionsResponse | null</pre></summary>
