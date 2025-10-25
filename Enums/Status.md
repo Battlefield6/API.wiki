@@ -1,21 +1,19 @@
-# Status
-
 | Name | Description |
 |------|-------------|
-| **OK** |  |
-| **CANCELLED** |  |
-| **UNKNOWN** |  |
-| **INVALID_ARGUMENT** |  |
-| **DEADLINE_EXCEEDED** |  |
-| **NOT_FOUND** |  |
-| **ALREADY_EXISTS** |  |
-| **PERMISSION_DENIED** |  |
-| **RESOURCE_EXHAUSTED** |  |
-| **FAILED_PRECONDITION** |  |
-| **ABORTED** |  |
-| **OUT_OF_RANGE** |  |
-| **UNIMPLEMENTED** |  |
-| **INTERNAL** |  |
-| **UNAVAILABLE** |  |
-| **DATA_LOSS** |  |
-| **UNAUTHENTICATED** |  |
+| `Status.OK` |  |
+| `Status.CANCELLED` |  |
+| `Status.UNKNOWN` |  |
+| `Status.INVALID_ARGUMENT` |  |
+| `Status.DEADLINE_EXCEEDED` |  |
+| `Status.NOT_FOUND` |  |
+| `Status.ALREADY_EXISTS` |  |
+| `Status.PERMISSION_DENIED` |  |
+| `Status.RESOURCE_EXHAUSTED` |  |
+| `Status.FAILED_PRECONDITION` |  |
+| `Status.ABORTED` |  |
+| `Status.OUT_OF_RANGE` |  |
+| `Status.UNIMPLEMENTED` |  |
+| `Status.INTERNAL` |  |
+| `Status.UNAVAILABLE` |  |
+| `Status.DATA_LOSS` |  |
+| `Status.UNAUTHENTICATED` |  |
