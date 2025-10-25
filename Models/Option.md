@@ -6,11 +6,11 @@
 
 <details><summary><pre lang="typescript">fromJSON(json): Option</pre></summary>
 
-**Parameters:**
+###### Parameters
 
 <table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>json</b></td><td><pre copy="false" lang="typescript">any</pre></td><td></td></tr></tr></tbody></table>
 
-**Returns:**
+###### Returns
 
 <pre lang="typescript">Option</pre>
 

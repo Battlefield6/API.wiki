@@ -9,7 +9,7 @@
 `new Team(teamId, capacity)`
 
 
-**Parameters:**
+###### Parameters
 
 <table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>teamId</b> *(optional)*</td><td><pre copy="false" lang="typescript">number</pre></td><td> (default: `0`)</td></tr><tr><td><b>capacity</b> *(optional)*</td><td><pre copy="false" lang="typescript">number</pre></td><td> (default: `0`)</td></tr></tr></tbody></table>
 
@@ -17,7 +17,7 @@
 
 <details><summary><pre lang="typescript">fromJSON(team): void</pre></summary>
 
-**Parameters:**
+###### Parameters
 
 <table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>team</b></td><td><pre copy="false" lang="typescript">any</pre></td><td></td></tr></tr></tbody></table>
 
@@ -25,7 +25,7 @@
 
 </details><details><summary><pre lang="typescript">toJSON(): any</pre></summary>
 
-**Returns:**
+###### Returns
 
 <pre lang="typescript">any</pre>
 

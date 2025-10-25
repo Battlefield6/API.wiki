@@ -1,10 +1,10 @@
 <details><summary>List all available blueprints.<pre lang="typescript">list(): Blueprint[] | null</pre></summary>
 
-**Returns:**
+###### Returns
 
 <pre lang="typescript">Promise&lt;Blueprint[] | null&gt;</pre>
 
-**Example:**
+###### Example
 
 ```typescript copy
 import { Blueprints } from 'battlefield6-api';
@@ -19,15 +19,15 @@ console.log('Blueprints:', blueprints);
 
 </details><details><summary>Get all blueprints by given id's.<pre lang="typescript">get(ids): Blueprint[] | null</pre></summary>
 
-**Parameters:**
+###### Parameters
 
 <table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td><b>ids</b></td><td><pre copy="false" lang="typescript">BlueprintId[]</pre></td><td>Array of blueprint ids.</td></tr></tr></tbody></table>
 
-**Returns:**
+###### Returns
 
 <pre lang="typescript">Promise&lt;Blueprint[] | null&gt;</pre>
 
-**Example:**
+###### Example
 
 ```typescript copy
 import { Blueprints } from 'battlefield6-api';
