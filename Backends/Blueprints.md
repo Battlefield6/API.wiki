@@ -4,8 +4,6 @@
 
 <pre lang="typescript">Promise&lt;Blueprint[] | null&gt;</pre>
 
----
-
 **Example:**
 
 ```typescript copy
@@ -28,8 +26,6 @@ console.log('Blueprints:', blueprints);
 **Returns:**
 
 <pre lang="typescript">Promise&lt;Blueprint[] | null&gt;</pre>
-
----
 
 **Example:**
 
