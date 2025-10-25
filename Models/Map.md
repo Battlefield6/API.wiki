@@ -1,10 +1,10 @@
-<details><summary><code lang="typescript">toJSON(): any</code></summary>
+<details><summary><pre lang="typescript"><code>toJSON(): any</code></pre></summary>
 
 **Returns:** `any`
 
 -----
 
-</details><details><summary><code lang="typescript">fromJSON(map): void</code></summary>
+</details><details><summary><pre lang="typescript"><code>fromJSON(map): void</code></pre></summary>
 
 **Parameters:**
 
