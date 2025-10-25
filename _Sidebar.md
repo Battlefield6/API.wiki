@@ -1,4 +1,8 @@
-###### Backends
+###### General
+
+<small>The actual abstraction layer for retrieving or sending data from the portal server.</small>
+
+<p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Battlefield6/API/wiki/Assets/Dark/Icons/Backend.png#gh-dark-mode-only"><img alt="" valign="middle" src="https://github.com/Battlefield6/API/wiki/Assets/Light/Icons/Backend.png"></picture> <a href="Installation">Installation</a></p><p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Battlefield6/API/wiki/Assets/Dark/Icons/Backend.png#gh-dark-mode-only"><img alt="" valign="middle" src="https://github.com/Battlefield6/API/wiki/Assets/Light/Icons/Backend.png"></picture> <a href="Usage">Usage</a></p><p>⠀⠀<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Battlefield6/API/wiki/Assets/Dark/Icons/Backend.png#gh-dark-mode-only"><img alt="" valign="middle" src="https://github.com/Battlefield6/API/wiki/Assets/Light/Icons/Backend.png"></picture> <a href="Examples">Examples</a></p>###### Backends
 
 <small>The actual abstraction layer for retrieving or sending data from the portal server.</small>
 
