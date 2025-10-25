@@ -1,3 +1,7 @@
+Represents the basic information (blueprints) of the entire game, the possible settings, and the predefined and configured options.
+
+## Methods
+
 <details><summary><pre lang="typescript">getId(): string</pre></summary>
 
 ###### Returns
