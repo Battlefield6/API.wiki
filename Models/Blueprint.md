@@ -94,6 +94,38 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
+</details><details><summary>Returns all tags.<pre lang="typescript">getTags(): Tag[]</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">Tag[]</pre>
+
+-----
+
+</details><details><summary>Sets the tags.<pre lang="typescript">setTags(tags): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>tags</b></td><td valign="top"><pre copy="false" lang="typescript">Tag[]</pre></td><td valign="top">Array of tags</td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary>Adds a tag to the list of tags.<pre lang="typescript">addTag(tag): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>tag</b></td><td valign="top"><pre copy="false" lang="typescript">Tag</pre></td><td valign="top">The tag to add</td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary>Removes a tag from the list of tags.<pre lang="typescript">removeTag(index): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>index</b></td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top">The index of the tag to remove</td></tr></tr></tbody></table>
+
+-----
+
 </details><details><summary>Returns all unique categories from all settings/options.<pre lang="typescript">getCategories(): string[]</pre></summary>
 
 ###### Returns
@@ -102,11 +134,11 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
-</details><details><summary>Returns all options that belong to a specific category.<pre lang="typescript">getOptionsByCategory(category): Option[]</pre></summary>
+</details><details><summary>Returns all options, optionally filtered by category.<pre lang="typescript">getOptions(category?): Option[]</pre></summary>
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>category</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top">The category name to filter by</td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>category</b> *(optional)*</td><td valign="top"><pre copy="false" lang="typescript">string | undefined</pre></td><td valign="top">Optional category name to filter by. If not provided, returns all options.</td></tr></tr></tbody></table>
 
 ###### Returns
 
@@ -123,14 +155,6 @@ Represents the basic information (blueprints) of the entire game, the possible s
 ###### Returns
 
 <pre lang="typescript">boolean</pre>
-
------
-
-</details><details><summary>Returns all settings/options.<pre lang="typescript">getSettings(): Option[]</pre></summary>
-
-###### Returns
-
-<pre lang="typescript">Option[]</pre>
 
 -----
 

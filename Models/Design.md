@@ -1,4 +1,4 @@
-<details><summary><pre lang="typescript">getDesignId(): string</pre></summary>
+<details><summary><pre lang="typescript">getId(): string</pre></summary>
 
 ###### Returns
 
@@ -6,15 +6,15 @@
 
 -----
 
-</details><details><summary><pre lang="typescript">setDesignId(designId): void</pre></summary>
+</details><details><summary><pre lang="typescript">setId(id): void</pre></summary>
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>designId</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top"></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>id</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top"></td></tr></tr></tbody></table>
 
 -----
 
-</details><details><summary><pre lang="typescript">getDesignName(): string</pre></summary>
+</details><details><summary><pre lang="typescript">getName(): string</pre></summary>
 
 ###### Returns
 
@@ -22,11 +22,11 @@
 
 -----
 
-</details><details><summary><pre lang="typescript">setDesignName(designName): void</pre></summary>
+</details><details><summary><pre lang="typescript">setName(name): void</pre></summary>
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>designName</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top"></td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>name</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top"></td></tr></tr></tbody></table>
 
 -----
 
