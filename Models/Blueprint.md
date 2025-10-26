@@ -94,6 +94,46 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 -----
 
+</details><details><summary>Returns all unique categories from all settings/options.<pre lang="typescript">getCategories(): string[]</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">string[]</pre>
+
+-----
+
+</details><details><summary>Returns all options that belong to a specific category.<pre lang="typescript">getOptionsByCategory(category): Option[]</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>category</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top">The category name to filter by</td></tr></tr></tbody></table>
+
+###### Returns
+
+<pre lang="typescript">Option[]</pre>
+
+-----
+
+</details><details><summary>Checks if a specific category exists in any of the options.<pre lang="typescript">hasCategory(category): boolean</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>category</b></td><td valign="top"><pre copy="false" lang="typescript">string</pre></td><td valign="top">The category name to check</td></tr></tr></tbody></table>
+
+###### Returns
+
+<pre lang="typescript">boolean</pre>
+
+-----
+
+</details><details><summary>Returns all settings/options.<pre lang="typescript">getSettings(): Option[]</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">Option[]</pre>
+
+-----
+
 </details><details><summary>Converts the received JSON data into a Blueprint object.<pre lang="typescript">fromJSON(json): Blueprint</pre></summary>
 
 ###### Parameters
