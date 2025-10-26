@@ -126,6 +126,134 @@
 
 -----
 
+</details><details><summary><pre lang="typescript">getCreator(): Creator</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">Creator</pre>
+
+-----
+
+</details><details><summary><pre lang="typescript">setCreator(creator): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>creator</b></td><td valign="top"><pre copy="false" lang="typescript">Creator</pre></td><td valign="top"></td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary><pre lang="typescript">getSettings(): Settings</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">Settings</pre>
+
+-----
+
+</details><details><summary><pre lang="typescript">setSettings(settings): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>settings</b></td><td valign="top"><pre copy="false" lang="typescript">Settings</pre></td><td valign="top"></td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary><pre lang="typescript">getDesign(): Design</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">Design</pre>
+
+-----
+
+</details><details><summary><pre lang="typescript">setDesign(design): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>design</b></td><td valign="top"><pre copy="false" lang="typescript">Design</pre></td><td valign="top"></td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary><pre lang="typescript">getLikes(): number</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">number</pre>
+
+-----
+
+</details><details><summary><pre lang="typescript">setLikes(likes): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>likes</b></td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top"></td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary><pre lang="typescript">getPublishAt(): Date | null</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">Date | null</pre>
+
+-----
+
+</details><details><summary><pre lang="typescript">setPublishAt(publishAt): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>publishAt</b></td><td valign="top"><pre copy="false" lang="typescript">Date</pre></td><td valign="top"></td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary><pre lang="typescript">getModerationState(): number</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">number</pre>
+
+-----
+
+</details><details><summary><pre lang="typescript">setModerationState(moderationState): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>moderationState</b></td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top"></td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary><pre lang="typescript">getShortCode(): string | null</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">string | null</pre>
+
+-----
+
+</details><details><summary><pre lang="typescript">setShortCode(shortCode): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>shortCode</b></td><td valign="top"><pre copy="false" lang="typescript">string | null</pre></td><td valign="top"></td></tr></tr></tbody></table>
+
+-----
+
+</details><details><summary><pre lang="typescript">getMaps(): MapRotation</pre></summary>
+
+###### Returns
+
+<pre lang="typescript">MapRotation</pre>
+
+-----
+
+</details><details><summary><pre lang="typescript">setMaps(maps): void</pre></summary>
+
+###### Parameters
+
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>maps</b></td><td valign="top"><pre copy="false" lang="typescript">MapRotation</pre></td><td valign="top"></td></tr></tr></tbody></table>
+
+-----
+
 </details><details><summary><pre lang="typescript">fromJSON(data): PlayElement</pre></summary>
 
 ###### Parameters
