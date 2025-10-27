@@ -138,7 +138,7 @@ Represents the basic information (blueprints) of the entire game, the possible s
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>category</b> *(optional)*</td><td valign="top"><pre copy="false" lang="typescript">string | undefined</pre></td><td valign="top">Optional category name to filter by. If not provided, returns all options.</td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>category</b> <i>(optional)</i></td><td valign="top"><pre copy="false" lang="typescript">string | undefined</pre></td><td valign="top">Optional category name to filter by. If not provided, returns all options.</td></tr></tr></tbody></table>
 
 ###### Returns
 

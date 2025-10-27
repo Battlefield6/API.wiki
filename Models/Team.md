@@ -11,7 +11,7 @@
 
 ###### Parameters
 
-<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>teamId</b> *(optional)*</td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top">The team ID. (default: `0`)</td></tr><tr><td valign="top"><b>capacity</b> *(optional)*</td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top">The team capacity. (default: `0`)</td></tr></tr></tbody></table>
+<table><thead><tr><th width="500px">Name</th><th width="500px">Type</th><th width="500px">Description</th></tr></thead><tbody><tr width="600px"><tr><td valign="top"><b>teamId</b> <i>(optional)</i></td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top">The team ID. (default: <code>0</code>)</td></tr><tr><td valign="top"><b>capacity</b> <i>(optional)</i></td><td valign="top"><pre copy="false" lang="typescript">number</pre></td><td valign="top">The team capacity. (default: <code>0</code>)</td></tr></tr></tbody></table>
 
 ## Methods
 
